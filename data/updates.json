@@ -1,5 +1,75 @@
 [
   {
+    "id": "b927bef4afc78558",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "২০২৬–২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণিতে ভর্তির সংশোধিত বিজ্ঞপ্তি",
+    "url": "https://www.juniv.edu/discussion/18679",
+    "pdf": false,
+    "detectedAt": "2026-11-29T13:19:19.611Z"
+  },
+  {
+    "id": "37f13361ed57c711",
+    "source": "bup",
+    "code": "BUP",
+    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+    "title": "Admission Advertisement (Session: 2026–2027)",
+    "url": "https://admission.bup.edu.bd/Admission/AdmssionCircular.aspx",
+    "pdf": false,
+    "detectedAt": "2026-11-29T13:19:19.611Z"
+  },
+  {
+    "id": "d03eefcb925e076a",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৬ সালের বি.এসসি (অনার্স) ইন অ্যারোনটিক্যাল এন্ড এভিয়েশন সায়েন্স প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_17367_pub_date_29112026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-11-29T13:19:19.611Z"
+  },
+  {
+    "id": "376a392c4846cd96",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৬ সালের বিবিএ (অনার্স) ইন এভিয়েশন ম্যানেজমেন্ট প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_17368_pub_date_29112026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-11-29T13:19:19.611Z"
+  },
+  {
+    "id": "1d59d0b2ec36b867",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৬ সালের বিবিএ (প্রফেশনাল) প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফরমপূরণের সংশোধিত বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_17372_pub_date_29112026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-11-29T13:19:19.611Z"
+  },
+  {
+    "id": "33c3987d2726171b",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ে ২০২৬-২৭ শিক্ষাবর্ষে স্নাতক ও বিবিএ ১ম বর্ষের ভর্তির অনলাইন আবেদন কার্যক্রম উদ্বোধন",
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
+    "pdf": false,
+    "detectedAt": "2026-11-29T13:19:19.611Z"
+  },
+  {
+    "id": "bbeb2dc648dae121",
+    "source": "jkkniu",
+    "code": "JKKNIU",
+    "name": "জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়",
+    "title": "weekend MBA Admission Notice",
+    "url": "https://www.jkkniu.edu.bd/notice/weekend-mba-admission-notice-6b0bb7d08bc38",
+    "pdf": false,
+    "detectedAt": "2026-11-29T13:19:19.611Z"
+  },
+  {
     "id": "9839cb6d04024db4",
     "source": "ru",
     "code": "RU",
