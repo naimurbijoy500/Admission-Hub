@@ -1,5 +1,75 @@
 [
   {
+    "id": "c6b5b15de93d5a6a",
+    "source": "ru",
+    "code": "RU",
+    "name": "রাজশাহী বিশ্ববিদ্যালয়",
+    "title": "পিজিডিএড (বিএড সমমান)-২৯তম ব্যাচ (সেশন: জানুয়ারি’২০২৭-ডিসেম্বর’২০২৭) ও এমএড (সান্ধ্যকালীন) ১০তম ব্যাচ (সেশন: জানুয়ারি’২০২৭-ডিসেম্বর’২০২৭) প্রোগ্রামে পুনঃ ভর্তি বিজ্ঞপ্তি",
+    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%be%e0%a6%a8-%e0%a7%a8%e0%a7%af%e0%a6%a4%e0%a6%ae/",
+    "pdf": false,
+    "detectedAt": "2026-12-01T06:50:48.939Z"
+  },
+  {
+    "id": "369bd09b59ffd0f3",
+    "source": "ru",
+    "code": "RU",
+    "name": "রাজশাহী বিশ্ববিদ্যালয়",
+    "title": "ইংরেজী বিভাগে সন্ধ্যাকালীন এম.এ. ইন ইংলিশ এবং এম.এ.ইন ই. এল. টি. প্রোগ্রামে ১৪ তম ব্যাচের ভর্তি বিজ্ঞপ্তি",
+    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%87%e0%a6%82%e0%a6%b0%e0%a7%87%e0%a6%9c%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b2/",
+    "pdf": false,
+    "detectedAt": "2026-12-01T06:50:48.939Z"
+  },
+  {
+    "id": "43fd8ac1d6194209",
+    "source": "ru",
+    "code": "RU",
+    "name": "রাজশাহী বিশ্ববিদ্যালয়",
+    "title": "International Students",
+    "url": "https://admstorage.ru.ac.bd/storage/files/DMJab9a4R6HUrjHLfdeRy55F2ng8JCWQ_1796104902.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-01T06:50:48.939Z"
+  },
+  {
+    "id": "d8cd3b3b1c99bc9a",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার পত্রকোড সংশোধন সংক্রান্ত জরুরি বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_6229_pub_date_30112026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-01T06:50:48.939Z"
+  },
+  {
+    "id": "fed6d467298594f2",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Time extension for admission of MSARL program, 271 Term (January - June 2027) 2026-12-01",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883348215253490.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-01T06:50:48.939Z"
+  },
+  {
+    "id": "57fc1a6b79e7675f",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "Admission Announcement of M.Sc. in CSE (Professional) Program, Spring-2027",
+    "url": "https://jnu.ac.bd/assets/notice/58f8cbf5e89d3933658e31a678f78455.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-01T06:50:48.939Z"
+  },
+  {
+    "id": "ea7f2b5eaa16fc8a",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Eligible Candidates of MSc in Textile Engineering Admission Test, Session 2027",
+    "url": "https://www.butex.edu.bd/eligible-candidates-of-msc-in-textile-engineering-admission-test-session-2027/",
+    "pdf": false,
+    "detectedAt": "2026-12-01T06:50:48.939Z"
+  },
+  {
     "id": "bb092e373b51f7cd",
     "source": "bup",
     "code": "BUP",
