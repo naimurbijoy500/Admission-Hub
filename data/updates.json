@@ -1,5 +1,65 @@
 [
   {
+    "id": "e74479c186d4e598",
+    "source": "bup",
+    "code": "BUP",
+    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+    "title": "Postdoctoral Research and Fellowship",
+    "url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramPostdoctoral.aspx",
+    "pdf": false,
+    "detectedAt": "2026-12-02T04:24:43.621Z"
+  },
+  {
+    "id": "921e3834553f7e3f",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "এমবিএ (বাংলা মাধ্যম) প্রোগ্রামের ১২তম ব্যাচের মৌখিক পরীক্ষা ও আবেদন পত্র যাচাই-বাছাই বিজ্ঞপ্তি 2026-12-01",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883363221308031.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-02T04:24:43.621Z"
+  },
+  {
+    "id": "8c0164f35adc0215",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Finally Selected Applicant List for Admission of MS program (January - June 2027) 2026-12-01",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883365341632379.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-02T04:24:43.621Z"
+  },
+  {
+    "id": "e11bda32071ffe44",
+    "source": "ruet",
+    "code": "RUET",
+    "name": "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (রুয়েট)",
+    "title": "Kindly inform the Academic Section in writing by 30.11.26 if any of your close relatives are appearing for the 2026–27 a...",
+    "url": "https://www.ruet.ac.bd/notice/kindly-inform-the-academic-section-in-writing-by-301126-if-any-of-your-close-relatives-are-appearing-for-the-202627-admission-test",
+    "pdf": false,
+    "detectedAt": "2026-12-02T04:24:43.621Z"
+  },
+  {
+    "id": "9c10bdc9c597502c",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "শিক্ষা ও গবেষণা ইনস্টিটিউট (আইইআর) এর বিএড (প্রফেশনাল) এবং এমএড (প্রফেশনাল) প্রোগ্রামের ভর্তি বিজ্ঞপ্তি ও আবেদন ফরম",
+    "url": "https://jnu.ac.bd/assets/notice/b5a221106969ed3eb425f0c1762a0697.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-02T04:24:43.621Z"
+  },
+  {
+    "id": "6742457ba2545842",
+    "source": "cvasu",
+    "code": "CVASU",
+    "name": "চট্টগ্রাম ভেটেরিনারি ও এনিম্যাল সাইন্সেস বিশ্ববিদ্যালয়",
+    "title": "Admission Notice For Foreign Student",
+    "url": "https://www.cvasu.ac.bd/news-and-events/883",
+    "pdf": false,
+    "detectedAt": "2026-12-02T04:24:43.621Z"
+  },
+  {
     "id": "c6b5b15de93d5a6a",
     "source": "ru",
     "code": "RU",
