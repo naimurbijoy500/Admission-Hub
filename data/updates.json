@@ -1,5 +1,75 @@
 [
   {
+    "id": "eaa974280ac6ee5b",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার ফলাফল প্রকাশের বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_6231_pub_date_02122026.PDF",
+    "pdf": true,
+    "detectedAt": "2026-12-03T04:57:26.963Z"
+  },
+  {
+    "id": "269a7fc7510f327a",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Finally Selected Applicant List for admission of PGDMU Program (9th Batch, 2026) 2026-12-02",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883449793994676.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-03T04:57:26.963Z"
+  },
+  {
+    "id": "8c351002aee706f7",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "List of Preliminary Selected Applicants for Viva-Voce of Master of Disaster Management (MDM) Program (5th Batch, January-2027) 2026-12-02",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883446925926922.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-03T04:57:26.963Z"
+  },
+  {
+    "id": "85a8f00c438b5730",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "List of Eligible Applicants for Written Admission Test of B.Sc in CSE Program, Session: 2025 - 2026 2026-12-02",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883440184641819.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-03T04:57:26.963Z"
+  },
+  {
+    "id": "49ae4afdc87988af",
+    "source": "ruet",
+    "code": "RUET",
+    "name": "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (রুয়েট)",
+    "title": "1st Year Even Semester (2025 Series) classes for EEE, CSE, ETE & ECE will remain suspended from 12/12/26 to 16/12/26 for...",
+    "url": "https://www.ruet.ac.bd/notice/1st-year-even-semester-2025-series-classes-for-eee-cse-ete-ece-will-remain-suspended-from-121226-to-161226-for-mid-semester-recess",
+    "pdf": false,
+    "detectedAt": "2026-12-03T04:57:26.963Z"
+  },
+  {
+    "id": "ce760ae67cccd8d9",
+    "source": "kuriau",
+    "code": "KuriAU",
+    "name": "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয়",
+    "title": "কৃষি গুচ্ছভুক্ত ৯ (নয়) টি পাবলিক বিশ্ববিদ্যালয়ে গুচ্ছ পদ্ধতিতে ২০২৬-২০২৭ শিক্ষাবর্ষে ১ম বর্ষ স্নাতক (সম্মান)/স্নাতক শ্রেণিরভর্তি নির্দেশিকা।",
+    "url": "https://kuriau.edu.bd/%e0%a6%95%e0%a7%83%e0%a6%b7%e0%a6%bf-%e0%a6%97%e0%a7%81%e0%a6%9a%e0%a7%8d%e0%a6%9b%e0%a6%ad%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4-%e0%a7%af-%e0%a6%a8%e0%a6%af%e0%a6%bc-%e0%a6%9f%e0%a6%bf-%e0%a6%aa-2/",
+    "pdf": false,
+    "detectedAt": "2026-12-03T04:57:26.963Z"
+  },
+  {
+    "id": "fc54902b2a168ac8",
+    "source": "kuriau",
+    "code": "KuriAU",
+    "name": "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয়",
+    "title": "কৃষি গুচ্ছভুক্ত ৯ (নয়) টি পাবলিক বিশ্ববিদ্যালয়ে গুচ্ছ পদ্ধতিতে ২০২৬-২০২৭ শিক্ষাবর্ষে ১ম বর্ষ স্নাতক (সম্মান)/স্নাতক শ্রেণিরভর্তি বিজ্ঞপ্তি।",
+    "url": "https://kuriau.edu.bd/%e0%a6%95%e0%a7%83%e0%a6%b7%e0%a6%bf-%e0%a6%97%e0%a7%81%e0%a6%9a%e0%a7%8d%e0%a6%9b%e0%a6%ad%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4-%e0%a7%af-%e0%a6%a8%e0%a6%af%e0%a6%bc-%e0%a6%9f%e0%a6%bf-%e0%a6%aa/",
+    "pdf": false,
+    "detectedAt": "2026-12-03T04:57:26.963Z"
+  },
+  {
     "id": "e74479c186d4e598",
     "source": "bup",
     "code": "BUP",
