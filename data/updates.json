@@ -1,5 +1,35 @@
 [
   {
+    "id": "7edfe99489a17b09",
+    "source": "bup",
+    "code": "BUP",
+    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+    "title": "Download",
+    "url": "https://admission.bup.edu.bd/Upload/Notices/Extended%20MDS%20(Professional)%20Admission%20Advertisement%20(Session%202026-2027).pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-04T14:45:31.380Z"
+  },
+  {
+    "id": "b9ccf967d4d97908",
+    "source": "kuet",
+    "code": "KUET",
+    "name": "খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (কুয়েট)",
+    "title": "03-Dec-2026 বিজ্ঞপ্তি - জানুয়ারী, ২৭ সেমিষ্টারে স্নাতকোত্তর প্রোগ্রামে আবেদনকৃত শিক্ষার্থীদের ভর্তি পরীক্ষা (লিখিত/মৌখিক) সংক্রান্ত",
+    "url": "https://drive.google.com/file/d/1yCwPyJhvq1tyrATKtLxNFx05vgAca2gF/view?usp=sharing",
+    "pdf": false,
+    "detectedAt": "2026-12-04T14:45:31.380Z"
+  },
+  {
+    "id": "c028e84989e2dc91",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Result of MSc in Textile Engineering Admission Test (Session-2027)",
+    "url": "https://www.butex.edu.bd/result-of-msc-in-textile-engineering-admission-test-session-2027/",
+    "pdf": false,
+    "detectedAt": "2026-12-04T14:45:31.380Z"
+  },
+  {
     "id": "7f325a5c8a52edf3",
     "source": "ju",
     "code": "JU",
