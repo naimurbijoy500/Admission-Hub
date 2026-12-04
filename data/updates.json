@@ -1,5 +1,35 @@
 [
   {
+    "id": "7f325a5c8a52edf3",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "Final Admission List of the MPhil and PhD Program (July-December 2026)",
+    "url": "https://www.juniv.edu/discussion/18692",
+    "pdf": false,
+    "detectedAt": "2026-12-04T05:55:15.902Z"
+  },
+  {
+    "id": "8f9205b006ada83c",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার প্রকাশিত ফলাফলের উত্তরপত্র পুনঃমূল্যায়নের আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_6232_pub_date_03122026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-04T05:55:15.902Z"
+  },
+  {
+    "id": "2c97addae9d9649f",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "বাউবি’র ওপেন স্কুল পরিচালিত এমবিএ (বাংলা) প্রোগ্রামের ১২তম ব্যাচের ভর্তি শিক্ষার্থীদের মৌখিক পরীক্ষা ও আবেদনপত্র যাচাই-বাছাই প্রসঙ্গে 2026-12-03",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883535945895967.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-04T05:55:15.902Z"
+  },
+  {
     "id": "eaa974280ac6ee5b",
     "source": "nu",
     "code": "NU",

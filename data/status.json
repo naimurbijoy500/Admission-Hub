@@ -2,8 +2,8 @@
   "sources": {
     "gst-admission": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -11,8 +11,8 @@
     },
     "du": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 18,
       "latest": [
@@ -61,8 +61,8 @@
     },
     "buet": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -70,8 +70,8 @@
     },
     "ru": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 10,
       "latest": [
@@ -120,8 +120,8 @@
     },
     "iu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 4,
       "latest": [
@@ -150,8 +150,8 @@
     },
     "sust": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 21,
       "latest": [
@@ -200,8 +200,8 @@
     },
     "bau": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -240,10 +240,10 @@
     },
     "nu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
-      "linkCount": 646,
+      "linkCount": 645,
       "latest": [
         {
           "title": "Admission Service",
@@ -276,22 +276,22 @@
           "pdf": false
         },
         {
-          "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার ফলাফল প্রকাশের বিজ্ঞপ্তি।",
-          "url": "https://www.nu.ac.bd/uploads/notices/notice_6231_pub_date_02122026.PDF",
+          "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার প্রকাশিত ফলাফলের উত্তরপত্র পুনঃমূল্যায়নের আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
+          "url": "https://www.nu.ac.bd/uploads/notices/notice_6232_pub_date_03122026.pdf",
           "pdf": true
         },
         {
-          "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার পত্রকোড সংশোধন সংক্রান্ত জরুরি বিজ্ঞপ্তি।",
-          "url": "https://www.nu.ac.bd/uploads/notices/notice_6229_pub_date_30112026.pdf",
+          "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার ফলাফল প্রকাশের বিজ্ঞপ্তি।",
+          "url": "https://www.nu.ac.bd/uploads/notices/notice_6231_pub_date_02122026.PDF",
           "pdf": true
         }
       ],
-      "lastNewAt": "2026-12-03T04:57:26.963Z"
+      "lastNewAt": "2026-12-04T05:55:15.902Z"
     },
     "bou": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 9,
       "latest": [
@@ -309,6 +309,11 @@
           "title": "Online Admission Apply for admission online",
           "url": "https://bou.ac.bd/BOU/Admission",
           "pdf": false
+        },
+        {
+          "title": "বাউবি’র ওপেন স্কুল পরিচালিত এমবিএ (বাংলা) প্রোগ্রামের ১২তম ব্যাচের ভর্তি শিক্ষার্থীদের মৌখিক পরীক্ষা ও আবেদনপত্র যাচাই-বাছাই প্রসঙ্গে 2026-12-03",
+          "url": "https://www.bou.ac.bd/upload/notice/admission/1883535945895967.pdf",
+          "pdf": true
         },
         {
           "title": "Finally Selected Applicant List for admission of PGDMU Program (9th Batch, 2026) 2026-12-02",
@@ -329,19 +334,14 @@
           "title": "এমবিএ (বাংলা মাধ্যম) প্রোগ্রামের ১২তম ব্যাচের মৌখিক পরীক্ষা ও আবেদন পত্র যাচাই-বাছাই বিজ্ঞপ্তি 2026-12-01",
           "url": "https://www.bou.ac.bd/upload/notice/admission/1883363221308031.pdf",
           "pdf": true
-        },
-        {
-          "title": "Time extension for admission of MSARL program, 271 Term (January - June 2027) 2026-12-01",
-          "url": "https://www.bou.ac.bd/upload/notice/admission/1883348215253490.pdf",
-          "pdf": true
         }
       ],
-      "lastNewAt": "2026-12-03T04:57:26.963Z"
+      "lastNewAt": "2026-12-04T05:55:15.902Z"
     },
     "ku": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -349,8 +349,8 @@
     },
     "bsmmu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -358,17 +358,58 @@
     },
     "cu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
-      "linkCount": 0,
-      "latest": [],
+      "linkCount": 11,
+      "latest": [
+        {
+          "title": "Undergraduate Studies",
+          "url": "http://cu.ac.bd/content/index.php?menumapno=32",
+          "pdf": false
+        },
+        {
+          "title": "Admission Test 2025-2026",
+          "url": "https://admission.cu.ac.bd/",
+          "pdf": false
+        },
+        {
+          "title": "Undergraduate Research",
+          "url": "http://cu.ac.bd/content/index.php?menumapno=77",
+          "pdf": false
+        },
+        {
+          "title": "বিস্তারিত দেখুন",
+          "url": "https://cu.ac.bd/wp-content/uploads/2026/10/Notice-for-admission-to-diploma-courses-in-various-languages-__for-the-2026-2027-academic-year.pdf",
+          "pdf": true
+        },
+        {
+          "title": "বিস্তারিত দেখুন",
+          "url": "https://cu.ac.bd/wp-content/uploads/2026/08/Admission-test-schedule-26-27.pdf",
+          "pdf": true
+        },
+        {
+          "title": "বিস্তারিত দেখুন",
+          "url": "https://cu.ac.bd/wp-content/uploads/2026/06/Admission-Notice-Several-Language-Certtificate-Course.pdf",
+          "pdf": true
+        },
+        {
+          "title": "বিস্তারিত দেখুন",
+          "url": "https://cu.ac.bd/wp-content/uploads/2026/02/MS-Admission-Test-Result-for-NoticeMathematics-Physics.pdf",
+          "pdf": true
+        },
+        {
+          "title": "বিস্তারিত দেখুন",
+          "url": "https://cu.ac.bd/wp-content/uploads/2025/12/Admission-Notice-25-26-_29.12.25.pdf",
+          "pdf": true
+        }
+      ],
       "lastNewAt": null
     },
     "mbstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -376,8 +417,8 @@
     },
     "hstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 14,
       "latest": [
@@ -426,8 +467,8 @@
     },
     "pstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -466,8 +507,8 @@
     },
     "ju": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 10,
       "latest": [
@@ -492,6 +533,11 @@
           "pdf": false
         },
         {
+          "title": "Final Admission List of the MPhil and PhD Program (July-December 2026)",
+          "url": "https://www.juniv.edu/discussion/18692",
+          "pdf": false
+        },
+        {
           "title": "২০২৬–২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণিতে ভর্তির সংশোধিত বিজ্ঞপ্তি",
           "url": "https://www.juniv.edu/discussion/18679",
           "pdf": false
@@ -502,22 +548,17 @@
           "pdf": false
         },
         {
-          "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে স্নাতক (সম্মান) শ্রেণিতে প্রথম বর্ষের ভর্তি পরীক্ষার অনলাইন রেজিস্ট্রেশন শুরু",
-          "url": "https://www.juniv.edu/discussion/18676",
-          "pdf": false
-        },
-        {
           "title": "Bachelor (Honours) Admission",
           "url": "http://admission.juniv.edu/",
           "pdf": false
         }
       ],
-      "lastNewAt": "2026-11-29T13:19:19.611Z"
+      "lastNewAt": "2026-12-04T05:55:15.902Z"
     },
     "sau-dhaka": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -531,8 +572,8 @@
     },
     "kuet": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -571,8 +612,8 @@
     },
     "agri-admission": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -580,8 +621,8 @@
     },
     "bsmrau": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 10,
       "latest": [
@@ -630,8 +671,8 @@
     },
     "ruet": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 8,
       "latest": [
@@ -680,10 +721,10 @@
     },
     "jnu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
-      "linkCount": 5,
+      "linkCount": 3,
       "latest": [
         {
           "title": "Undergraduate Admission",
@@ -699,24 +740,14 @@
           "title": "Ph.D. Admission",
           "url": "https://jnu.ac.bd/newsite/getdata/6008",
           "pdf": false
-        },
-        {
-          "title": "শিক্ষা ও গবেষণা ইনস্টিটিউট (আইইআর) এর বিএড (প্রফেশনাল) এবং এমএড (প্রফেশনাল) প্রোগ্রামের ভর্তি বিজ্ঞপ্তি ও আবেদন ফরম",
-          "url": "https://jnu.ac.bd/assets/notice/b5a221106969ed3eb425f0c1762a0697.pdf",
-          "pdf": true
-        },
-        {
-          "title": "Admission Announcement of M.Sc. in CSE (Professional) Program, Spring-2027",
-          "url": "https://jnu.ac.bd/assets/notice/58f8cbf5e89d3933658e31a678f78455.pdf",
-          "pdf": true
         }
       ],
       "lastNewAt": "2026-12-02T04:24:43.621Z"
     },
     "duet": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 13,
       "latest": [
@@ -765,8 +796,8 @@
     },
     "jkkniu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 7,
       "latest": [
@@ -810,13 +841,13 @@
     },
     "ckruet-admission": {
       "ok": false,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
       "error": "getaddrinfo EAI_AGAIN admissionckruet.ac.bd"
     },
     "cvasu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -855,8 +886,8 @@
     },
     "sau-sylhet": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 4,
       "latest": [
@@ -885,8 +916,8 @@
     },
     "just": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -905,8 +936,8 @@
     },
     "cuet": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -940,8 +971,8 @@
     },
     "cou": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 54,
       "latest": [
@@ -990,8 +1021,8 @@
     },
     "pust": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 14,
       "latest": [
@@ -1040,8 +1071,8 @@
     },
     "bup": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 29,
       "latest": [
@@ -1090,8 +1121,8 @@
     },
     "nstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -1105,8 +1136,8 @@
     },
     "rmstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1114,8 +1145,8 @@
     },
     "brur": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1149,8 +1180,8 @@
     },
     "bu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 7,
       "latest": [
@@ -1194,8 +1225,8 @@
     },
     "bsmrmu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 11,
       "latest": [
@@ -1244,8 +1275,8 @@
     },
     "dgme-admission": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 3,
       "latest": [
@@ -1269,8 +1300,8 @@
     },
     "cmu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -1284,8 +1315,8 @@
     },
     "rub": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 51,
       "latest": [
@@ -1334,8 +1365,8 @@
     },
     "bdu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1369,8 +1400,8 @@
     },
     "kau": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 19,
       "latest": [
@@ -1419,8 +1450,8 @@
     },
     "bsfmstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -1439,8 +1470,8 @@
     },
     "bsmraau": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1448,8 +1479,8 @@
     },
     "shu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1457,13 +1488,13 @@
     },
     "bsmrstup": {
       "ok": false,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
       "error": "getaddrinfo ENOTFOUND www.bsmrstup.ac.bd"
     },
     "rmu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 8,
       "latest": [
@@ -1512,8 +1543,8 @@
     },
     "hau": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 16,
       "latest": [
@@ -1562,8 +1593,8 @@
     },
     "smu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -1577,8 +1608,8 @@
     },
     "butex": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -1617,8 +1648,8 @@
     },
     "iau": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1652,13 +1683,13 @@
     },
     "bsmru": {
       "ok": false,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
       "error": "getaddrinfo EAI_AGAIN bsmru.ac.bd"
     },
     "gstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 15,
       "latest": [
@@ -1707,8 +1738,8 @@
     },
     "cstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -1727,8 +1758,8 @@
     },
     "sstu": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1736,8 +1767,8 @@
     },
     "kuriau": {
       "ok": true,
-      "lastChecked": "2026-12-03T04:57:26.963Z",
-      "lastSuccess": "2026-12-03T04:57:26.963Z",
+      "lastChecked": "2026-12-04T05:55:15.902Z",
+      "lastSuccess": "2026-12-04T05:55:15.902Z",
       "error": null,
       "linkCount": 4,
       "latest": [
@@ -1765,5 +1796,5 @@
       "lastNewAt": "2026-12-03T04:57:26.963Z"
     }
   },
-  "lastRun": "2026-12-03T04:57:26.963Z"
+  "lastRun": "2026-12-04T05:55:15.902Z"
 }
