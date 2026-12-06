@@ -1,5 +1,55 @@
 [
   {
+    "id": "b58c2602f1c90501",
+    "source": "bup",
+    "code": "BUP",
+    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+    "title": "Download",
+    "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Test%20Result%20(MESM-2027).pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-06T13:24:38.178Z"
+  },
+  {
+    "id": "dd59fbb0826cf1a5",
+    "source": "hstu",
+    "code": "HSTU",
+    "name": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "জানুয়ারি-জুন/২০২৫ সেমিস্টারে রসায়ন বিভাগে এমএস প্রোগ্রামে ছাত্র-ছাত্রী ভর্তি বিজ্ঞপ্তি",
+    "url": "https://hstu.ac.bd/page/single_notice/type/c/id/1531",
+    "pdf": false,
+    "detectedAt": "2026-12-06T13:24:38.178Z"
+  },
+  {
+    "id": "a2ac614ec602905d",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ের মাইক্রোবায়োলজি বিভাগের এমএসসি (প্রফেশনাল প্রোগ্রাম) ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139429",
+    "pdf": false,
+    "detectedAt": "2026-12-06T13:24:38.178Z"
+  },
+  {
+    "id": "49a9771db75ce7bf",
+    "source": "jkkniu",
+    "code": "JKKNIU",
+    "name": "জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়",
+    "title": "Admission for Undergraduate",
+    "url": "https://jkkniu.edu.bd/notice-board/admission/",
+    "pdf": false,
+    "detectedAt": "2026-12-06T13:24:38.178Z"
+  },
+  {
+    "id": "edc5853323636640",
+    "source": "bdu",
+    "code": "BDU",
+    "name": "গাজীপুর ডিজিটাল ইউনিভার্সিটি (বিডিইউ)",
+    "title": "GST গুচ্ছভূক্ত সমন্বিত ভর্তি পরীক্ষা ২০২৬-২৭ বিষয়ভিত্তিক আসন সংখ্যা ও অনুষদের ভর্তির শর্তাবলী",
+    "url": "https://uftb.ac.bd/uploads/topics/17965516368817.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-06T13:24:38.178Z"
+  },
+  {
     "id": "63fe239ca22ca29a",
     "source": "du",
     "code": "DU",
