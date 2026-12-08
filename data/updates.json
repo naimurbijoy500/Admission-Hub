@@ -1,5 +1,65 @@
 [
   {
+    "id": "cb7c834f83f2e03c",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "08 Dec ভর্তি বিজ্ঞপ্তি: প্রফেশনাল এম.এ. ইন ইসলামিক স্টাডিজ প্রোগ্রাম ২০২৭ 08 Dec, 2026",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29441",
+    "pdf": false,
+    "detectedAt": "2026-12-08T16:38:42.520Z"
+  },
+  {
+    "id": "c67d0202dd1b2abf",
+    "source": "pstu",
+    "code": "PSTU",
+    "name": "পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "January-June' 26 Session Master and PhD Admission Circular",
+    "url": "https://www.pstu.ac.bd/notices/january-june-26-session-master-and-phd-admission-circular",
+    "pdf": false,
+    "detectedAt": "2026-12-08T16:38:42.520Z"
+  },
+  {
+    "id": "dcd02f049407448c",
+    "source": "ruet",
+    "code": "RUET",
+    "name": "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (রুয়েট)",
+    "title": "Undergraduate Admission Circular of RUET for 2026-27 session",
+    "url": "https://www.ruet.ac.bd/notice/undergraduate-admission-circular-of-ruet-for-2026-27-session",
+    "pdf": false,
+    "detectedAt": "2026-12-08T16:38:42.520Z"
+  },
+  {
+    "id": "12322a2c624dad7e",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "Admission Result of M.Sc. in Microbiology (Professional) Program",
+    "url": "https://jnu.ac.bd/assets/notice/fd247c680ae782ac824a308641d2179a.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-08T16:38:42.520Z"
+  },
+  {
+    "id": "0a40f14eac8bdf3a",
+    "source": "bu",
+    "code": "BU",
+    "name": "বরিশাল বিশ্ববিদ্যালয় (ববি)",
+    "title": "বরিশাল বিশ্ববিদ্যালয়ের সামাজিক বিজ্ঞান অনুষদের সমাজবিজ্ঞান বিভাগের শিক্ষার্থীদের ২০২৪-২৫ শিক্ষাবর্ষে এমএসএস শ্রেণিতে ভর্তি নোটিশ",
+    "url": "https://www.bu.ac.bd/notice/20261206-1796714755-6b17b1030d4c9",
+    "pdf": false,
+    "detectedAt": "2026-12-08T16:38:42.520Z"
+  },
+  {
+    "id": "5603ff38cb67d412",
+    "source": "bsfmstu",
+    "code": "BSFMSTU",
+    "name": "জামালপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "Admission 2026-27",
+    "url": "https://jstu.ac.bd/finaladmission",
+    "pdf": false,
+    "detectedAt": "2026-12-08T16:38:42.520Z"
+  },
+  {
     "id": "36fbcd52125a09df",
     "source": "nu",
     "code": "NU",
