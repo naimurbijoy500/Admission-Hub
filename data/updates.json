@@ -1,5 +1,85 @@
 [
   {
+    "id": "ab9f1b2a73b1291d",
+    "source": "cu",
+    "code": "CU",
+    "name": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+    "title": "Admission Test 2026-2027",
+    "url": "https://admission.cu.ac.bd/",
+    "pdf": false,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
+    "id": "73ae015c39c0eece",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ১ম বর্ষ পরীক্ষার প্রকাশিত ফলাফলের উত্তরপত্র পুনঃমূল্যায়নের আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_6176_pub_date_09122026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
+    "id": "aed5f180a627c723",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "List of Finally Selected Applicants for Admission of PGDM & CIM Program (1st Level) - 251 Semester 2026-12-09",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884075097062650.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
+    "id": "a2208abfe4c5caeb",
+    "source": "kuet",
+    "code": "KUET",
+    "name": "খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (কুয়েট)",
+    "title": "09-Dec-2026 Photo and Signature Issues - Undergraduate Admission 2026-2027",
+    "url": "https://admission.kuet.ac.bd/notices/Photo_Sign_Notice_0001.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
+    "id": "2b423fa8382b5513",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Admission Notice: MBA in Textiles Program 9th Batch 3rd Semester",
+    "url": "https://www.butex.edu.bd/admission-notice-mba-in-textiles-program-9th-batch-3rd-semester/",
+    "pdf": false,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
+    "id": "9859bfdade9533ca",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Admission Notice: Ph.D in Textiles Program",
+    "url": "https://www.butex.edu.bd/admission-notice-ph-d-in-textiles-program/",
+    "pdf": false,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
+    "id": "cb2cce7e316231a8",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Admission Fees Payment of MSc in Textile Engineering/ MSc in Sustainability in Textiles/ MSc in Fashion Merchandising and Retailing Program Session: 2027",
+    "url": "https://www.butex.edu.bd/admission-fees-payment-of-msc-in-textile-engineering-msc-in-sustainability-in-textiles-msc-in-fashion-merchandising-and-retailing-program-session-2027/",
+    "pdf": false,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
+    "id": "04da921dbd13c5c6",
+    "source": "bu",
+    "code": "BU",
+    "name": "বরিশাল বিশ্ববিদ্যালয় (ববি)",
+    "title": "বরিশাল বিশ্ববিদ্যালয়ের সামাজিক বিজ্ঞান অনুষদের অর্থনীতি বিভাগের শিক্ষার্থীদের ২০২৪-২৫ শিক্ষাবর্ষে এমএসএস শ্রেণিতে ভর্তি নোটিশ",
+    "url": "https://www.bu.ac.bd/notice/20261208-1796802231-6b1906b7312a7",
+    "pdf": false,
+    "detectedAt": "2026-12-09T16:32:28.170Z"
+  },
+  {
     "id": "cb7c834f83f2e03c",
     "source": "du",
     "code": "DU",
