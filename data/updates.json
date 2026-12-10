@@ -1,5 +1,35 @@
 [
   {
+    "id": "4a138fceadb3d546",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "10 Dec পোস্ট-ডক্টরাল প্রোগ্রামে ২০২৭-২০২৮ ভর্তির বিজ্ঞপ্তি (বিইউপি) 10 Dec, 2026",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29464",
+    "pdf": false,
+    "detectedAt": "2026-12-10T06:49:45.726Z"
+  },
+  {
+    "id": "48c4623ef9da2f01",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "10 Dec ১ম বর্ষে অধ্যয়নরত শিক্ষার্থীদের প্রাক-স্নাতক বৃত্তি 10 Dec, 2026",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29462",
+    "pdf": false,
+    "detectedAt": "2026-12-10T06:49:45.726Z"
+  },
+  {
+    "id": "d686562dc38ee98a",
+    "source": "rmu",
+    "code": "RMU",
+    "name": "রাজশাহী মেডিকেল বিশ্ববিদ্যালয়",
+    "title": "Result of B.Sc. in Optometry First Year (First Professional) Examination, June-2026",
+    "url": "https://rmu.edu.bd/notices/result-of-b-sc-in-optometry-first-year-first-professional-examination-june-2026/",
+    "pdf": false,
+    "detectedAt": "2026-12-10T06:49:45.726Z"
+  },
+  {
     "id": "ab9f1b2a73b1291d",
     "source": "cu",
     "code": "CU",
