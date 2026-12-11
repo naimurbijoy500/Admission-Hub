@@ -1,5 +1,95 @@
 [
   {
+    "id": "cf409395c2b1e843",
+    "source": "cu",
+    "code": "CU",
+    "name": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+    "title": "বিস্তারিত দেখুন",
+    "url": "https://cu.ac.bd/wp-content/uploads/2026/12/Admission_Correction-_26-27.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "b4c82a2be9db8bcb",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Admission circular and instruction of Post Graduate Diploma in Information Science and Library Management (1st Batch, 2027) 2026-12-10",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883891097523513.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "11e89600458c075c",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Time extended for Admission of BAgEd Program, 2nd Semester, 262 Term 2026-12-10",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884173860603709.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "4a6ada9e2eca289e",
+    "source": "kuet",
+    "code": "KUET",
+    "name": "খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (কুয়েট)",
+    "title": "10-Dec-2026 PG Admission Test Result : January 2027",
+    "url": "https://drive.google.com/file/d/1GfUCYJgEdwrHlq-pJzcsR3gZ9-AxkthE/view?usp=sharing",
+    "pdf": false,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "9d3a43d63b115d96",
+    "source": "bu",
+    "code": "BU",
+    "name": "বরিশাল বিশ্ববিদ্যালয় (ববি)",
+    "title": "ঢাকা বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার জন্য পরিবহন নোটিশ",
+    "url": "https://www.bu.ac.bd/notice/20261210-1796894685-6b1a6fdd9df29",
+    "pdf": false,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "9ebfe458120a791a",
+    "source": "iau",
+    "code": "IAU",
+    "name": "ইসলামী আরবি বিশ্ববিদ্যালয়",
+    "title": "ভর্তি বাতিলের আবেদনপত্র (নতুন) ১৩/১১/২০২৫",
+    "url": "https://iau.edu.bd/wp-content/uploads/2025/11/%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "7df366cfd590804c",
+    "source": "iau",
+    "code": "IAU",
+    "name": "ইসলামী আরবি বিশ্ববিদ্যালয়",
+    "title": "ফাজিল স্নাতক (পাস) শ্রেণিতে ভর্তির আবেদন ফরম (নতুন) ১৩/১১/২০২৫",
+    "url": "https://iau.edu.bd/wp-content/uploads/2025/11/%E0%A6%AB%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B2-%E0%A6%B8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A6%95-%E0%A6%AA%E0%A6%BE%E0%A6%B8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8-%E0%A6%AB%E0%A6%B0%E0%A6%AE.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "e59c78c21ee3375e",
+    "source": "iau",
+    "code": "IAU",
+    "name": "ইসলামী আরবি বিশ্ববিদ্যালয়",
+    "title": "কামিল (স্নাতকোত্তর) মাস্টার্স ১ বছর মেয়াদী শ্রেণিতে ভর্তির আবেদন ফরম (নতুন) ১৩/১১/২০২৫",
+    "url": "https://iau.edu.bd/wp-content/uploads/2025/11/%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%B2-%E0%A6%B8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8B%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8-%E0%A7%A7-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%80-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8-%E0%A6%AB%E0%A6%B0%E0%A6%AE.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
+    "id": "ed18da80c11b11e0",
+    "source": "iau",
+    "code": "IAU",
+    "name": "ইসলামী আরবি বিশ্ববিদ্যালয়",
+    "title": "কামিল (স্নাতকোত্তর) ২ বছর মেয়াদী শ্রেণিতে ভর্তির আবেদন ফরম (নতুন) ১৩/১১/২০২৫",
+    "url": "https://iau.edu.bd/wp-content/uploads/2025/11/%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%B2-%E0%A6%B8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8B%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A7%A8-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%80-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8-%E0%A6%AB%E0%A6%B0%E0%A6%AE.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-11T00:04:43.598Z"
+  },
+  {
     "id": "4a138fceadb3d546",
     "source": "du",
     "code": "DU",
