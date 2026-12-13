@@ -1,5 +1,35 @@
 [
   {
+    "id": "ce826577fe865c17",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "স্নাতকোত্তর পর্যায়ে ভর্তির আবেদনের যোগ্যতা পুর্নযাচাই সংক্রান্ত ফলাফল (সংশোধিত)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2585/%E0%A6%B8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8B%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F%E0%A7%87-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%A4%E0%A6%BE-%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AB%E0%A6%B2%E0%A6%BE%E0%A6%AB%E0%A6%B2-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%BF%E0%A6%A4",
+    "pdf": false,
+    "detectedAt": "2026-12-13T13:21:52.175Z"
+  },
+  {
+    "id": "da47fafbda518504",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Result of MBA in Textiles Admission Test (Session-January, 2027)",
+    "url": "https://www.butex.edu.bd/result-of-mba-in-textiles-admission-test-session-january-2027/",
+    "pdf": false,
+    "detectedAt": "2026-12-13T13:21:52.175Z"
+  },
+  {
+    "id": "d1217f30a8c4aaa3",
+    "source": "rmu",
+    "code": "RMU",
+    "name": "রাজশাহী মেডিকেল বিশ্ববিদ্যালয়",
+    "title": "Result of B.Sc. in Nursing (Basic) 1st Year Examination, December-2025 (New Curriculum)",
+    "url": "https://rmu.edu.bd/notices/result-of-b-sc-in-nursing-basic-1st-year-examination-december-2025-new-curriculum/",
+    "pdf": false,
+    "detectedAt": "2026-12-13T13:21:52.175Z"
+  },
+  {
     "id": "49803cd0a1f0efe7",
     "source": "du",
     "code": "DU",
@@ -2967,26 +2997,6 @@
     "title": "Nov 05, 2026 Extended Deadline : Admission Circular of Masters in Information Systems Security (MISS-Professional...",
     "url": "https://www.bup.edu.bd/public/upload/news/20261105_1793855626.pdf",
     "pdf": true,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "bc7fa1d6c83a74a4",
-    "source": "bup",
-    "code": "BUP",
-    "name": "Bangladesh University of Professionals",
-    "title": "Nov 05, 2026 Extended Deadline : Admission Circular of Masters in Information & Communication Technology (MICT-Pr...",
-    "url": "https://www.bup.edu.bd/public/upload/news/20261105_1793855305.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "a56eabf641d49723",
-    "source": "bu",
-    "code": "BU",
-    "name": "University of Barishal",
-    "title": "বরিশাল বিশ্ববিদ্যালয়ের ব্যবসায় শিক্ষা অনুষদের ফিন্যান্স এন্ড ব্যাংকিং বিভাগ থেকে স্নাতক (সম্মান) ডিগ্রি সম্পন্নকারী শিক্ষার্থীদের ২০২৪-২৫ শিক্ষাবর্ষের স্নাতকোত্তর (এমবিএ) শ্রেণিতে ভর্তি নোটিশ",
-    "url": "https://www.bu.ac.bd/notice/20261104-1793866324-6aec3a5443de9",
-    "pdf": false,
     "detectedAt": "2026-11-05T12:16:17.430Z"
   }
 ]
