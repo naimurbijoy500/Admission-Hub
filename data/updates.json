@@ -1,5 +1,15 @@
 [
   {
+    "id": "d5b7cae40c6c56a4",
+    "source": "hstu",
+    "code": "HSTU",
+    "name": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "Undergraduate Admission Circular 2027",
+    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_updated_13_12_26.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-14T22:29:17.004Z"
+  },
+  {
     "id": "ef45229d8f11e560",
     "source": "du",
     "code": "DU",
@@ -2986,16 +2996,6 @@
     "name": "University of Dhaka",
     "title": "05 Nov এমফিল. পিএইচডি ও ডিবিএ প্রোগ্রামে ভর্তিচ্ছু প্রার্থীদের বিজ্ঞপ্তি 05 Nov, 2026",
     "url": "https://www.du.ac.bd/du_post_details/notice/29089",
-    "pdf": false,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "92ce0b2d0dcac7e8",
-    "source": "du",
-    "code": "DU",
-    "name": "University of Dhaka",
-    "title": "05 Nov ২০২৫-২০২৬ শিক্ষাবর্ষে এম.এস শ্রেণীর ভর্তি বিজ্ঞপ্তি 05 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29088",
     "pdf": false,
     "detectedAt": "2026-11-05T12:16:17.430Z"
   }
