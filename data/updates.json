@@ -1,5 +1,45 @@
 [
   {
+    "id": "ef45229d8f11e560",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "Admission Test for PMDM 20th Batch held",
+    "url": "https://www.du.ac.bd/du_post_details/news/29505",
+    "pdf": false,
+    "detectedAt": "2026-12-14T05:01:42.477Z"
+  },
+  {
+    "id": "6ceaa1efbf0c91e7",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "https://admission.sust.edu.bd",
+    "url": "https://admission.sust.edu.bd/",
+    "pdf": false,
+    "detectedAt": "2026-12-14T05:01:42.477Z"
+  },
+  {
+    "id": "79a134fefc00384b",
+    "source": "hstu",
+    "code": "HSTU",
+    "name": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "Undergraduate Admission Circular 2027",
+    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_27.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-14T05:01:42.477Z"
+  },
+  {
+    "id": "e8c738e456ba7005",
+    "source": "hstu",
+    "code": "HSTU",
+    "name": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "Undergraduate Admission Circular 2027",
+    "url": "https://hstu.ac.bd/page/single_notice/type/c/id/1534",
+    "pdf": false,
+    "detectedAt": "2026-12-14T05:01:42.477Z"
+  },
+  {
     "id": "ce826577fe865c17",
     "source": "duet",
     "code": "DUET",
@@ -2957,46 +2997,6 @@
     "title": "05 Nov ২০২৫-২০২৬ শিক্ষাবর্ষে এম.এস শ্রেণীর ভর্তি বিজ্ঞপ্তি 05 Nov, 2026",
     "url": "https://www.du.ac.bd/du_post_details/notice/29088",
     "pdf": false,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "10b988edb4dbc6fc",
-    "source": "du",
-    "code": "DU",
-    "name": "University of Dhaka",
-    "title": "05 Nov শক্তি ইনস্টিটিউটের ২০২৫-২০২৬ শিক্ষাবর্ষের MS in Renewable Energy Technology (MRET) কোর্সের ভর্তি পরিক্ষা স্থগিত 05 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29086",
-    "pdf": false,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "103b245d3777cc7e",
-    "source": "bou",
-    "code": "BOU",
-    "name": "Bangladesh Open University",
-    "title": "Time extension for admission of Professional MBA Program, Spring - 2026 2026-11-05",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1881003552256545.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "b98e9f60b7bf02e1",
-    "source": "jnu",
-    "code": "JnU",
-    "name": "Jagannath University",
-    "title": "Admission Announcement of M.Sc. in CSE (Professional) Program, Spring-2027",
-    "url": "https://jnu.ac.bd/assets/notice/4061e9ff8f9f0b6e6bc1d06616c107c3.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "debd8178156b4461",
-    "source": "bup",
-    "code": "BUP",
-    "name": "Bangladesh University of Professionals",
-    "title": "Nov 05, 2026 Extended Deadline : Admission Circular of Masters in Information Systems Security (MISS-Professional...",
-    "url": "https://www.bup.edu.bd/public/upload/news/20261105_1793855626.pdf",
-    "pdf": true,
     "detectedAt": "2026-11-05T12:16:17.430Z"
   }
 ]
