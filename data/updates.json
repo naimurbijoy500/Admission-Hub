@@ -1,5 +1,115 @@
 [
   {
+    "id": "e56b6f4b54f6100d",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "15 Dec এম.এস. ইন ডিজাস্টার সায়েন্স এন্ড ক্লাইমেট রেজিলিয়েন্স প্রোগ্রামের শূণ্য আসনে শিক্ষার্থী ভর্তি (নিয়মিত) 15 Dec, 2026",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29544",
+    "pdf": false,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "8d728e29952cad2f",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "২০২৬-২০২৭ শিক্ষাবর্ষে ১ম বর্ষ স্নাতক (সম্মান) শ্রেণির ভর্তি পরীক্ষায় অংশগ্রহণের জন্য অনলাইন আবেদনের সময়সীমা ১৫-১২-২০২৬ এর পরিবর্তে ১৮-১২-২০২৬ তারিখ রাত ১১.৫৯ পর্যন্ত ৩ (তিন) দিন বৃদ্ধি করা হলো। বিজ্ঞপ্তির অন্যান্য শর্তাবলী অপরিবর্তীত থাকবে ।",
+    "url": "https://api.juadmission.org/storage/uploads/2026-2027/notice/notice_6_1797332775ab91.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "6fcbd5a6e5fb193e",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "২০২৬–২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণিতে ভর্তির সংশোধিত বিজ্ঞপ্তি",
+    "url": "https://www.juniv.edu/discussion/18716",
+    "pdf": false,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "dd91541ec9ccac8c",
+    "source": "bup",
+    "code": "BUP",
+    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+    "title": "Download",
+    "url": "https://admission.bup.edu.bd/Upload/Notices/MISS%20Final%20Selected%20List%20Session%202026-2027.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "dd7450eb21a56c10",
+    "source": "bup",
+    "code": "BUP",
+    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+    "title": "Download",
+    "url": "https://admission.bup.edu.bd/Upload/Notices/MICT%20Final%20Selected%20List%20Session%202026-2027.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "04e784b2523104a9",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Finally Selected Applicant List for Admission of MDM Program (5th Batch, January 2027) 2026-12-15",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884627044794932.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "aa24513e7870fd94",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Waiting list for admission of BFSN Program (Session 2025-2026), 7th Batch 2026-12-15",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884611758465562.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "b8b5c1465d0482d5",
+    "source": "cou",
+    "code": "CoU",
+    "name": "কুমিল্লা বিশ্ববিদ্যালয় (কুবি)",
+    "title": "Comilla University Admission Test 2026 - 2027",
+    "url": "https://cou-admission.com/",
+    "pdf": false,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "1c7be2d4b4929406",
+    "source": "cou",
+    "code": "CoU",
+    "name": "কুমিল্লা বিশ্ববিদ্যালয় (কুবি)",
+    "title": "কুমিল্লা বিশ্ববিদ্যালয়ের স্নাতক (সম্মান) ১ম বর্ষ ২০২৬-২০২৭ ভর্তি পরীক্ষায় বিজ্ঞান ও প্রকৌশল অনুষদে নতুন বিভাগ অন্তর্ভুক্ত হতে পারে যা এই শিক্ষাবর্ষ হতে কার্যকর হবে। সেক্ষেত্রে মোট আসন সংখ্যা বৃদ্ধি পাবে।",
+    "url": "https://cou.ac.bd/program-category/undergraduate-program",
+    "pdf": false,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "8a2ea04c30094908",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "MBA Admission Notice (Session-January, 2027)",
+    "url": "https://www.butex.edu.bd/mba-admission-notice-session-january-2027/",
+    "pdf": false,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
+    "id": "1e399ac0f52baf6a",
+    "source": "bdu",
+    "code": "BDU",
+    "name": "গাজীপুর ডিজিটাল ইউনিভার্সিটি (বিডিইউ)",
+    "title": "স্নাতকোত্তর প্রোগ্রামের ২০২৫-২৬ সেশনে ভর্তির আবেদনের সময়সীমা বর্ধিতকরণ সংক্রান্ত বিজ্ঞপ্তি",
+    "url": "https://uftb.ac.bd/uploads/topics/17973340877924.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-15T16:45:28.940Z"
+  },
+  {
     "id": "d5b7cae40c6c56a4",
     "source": "hstu",
     "code": "HSTU",
@@ -2888,115 +2998,5 @@
     "url": "https://admission.sust.edu.bd/web/gallery/6.png",
     "pdf": false,
     "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "858abd224579be36",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "7.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/7.png",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "eb085164c8f80c18",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "10.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/10.png",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "9e26fd27eec143dc",
-    "source": "nu",
-    "code": "NU",
-    "name": "জাতীয় বিশ্ববিদ্যালয়",
-    "title": "২০২৪ সালের বিএসসি (অনার্স) ইন AMT, KMT ও FDT প্রথম বর্ষ ২য় সেমিস্টার পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
-    "url": "https://www.nu.ac.bd/uploads/notices/notice_17279_pub_date_05112026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "716172de9a8486ba",
-    "source": "nu",
-    "code": "NU",
-    "name": "জাতীয় বিশ্ববিদ্যালয়",
-    "title": "২০২৪ সালের বিবিএ (প্রফেশনাল) প্রথম বর্ষ ২য় সেমিস্টার পরীক্ষার উত্তরপত্র পুনর্মূল্যায়ন সংক্রান্ত বিজ্ঞপ্তি।",
-    "url": "https://www.nu.ac.bd/uploads/notices/notice_17277_pub_date_05112026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "d26bdad7319f6eaf",
-    "source": "nu",
-    "code": "NU",
-    "name": "জাতীয় বিশ্ববিদ্যালয়",
-    "title": "২০২৫ সালের অনার্স ১ম বর্ষ ব্যবহারিক পরীক্ষা (আইসিটি)-এর সংশোধিত কেন্দ্র তালিকা।",
-    "url": "https://www.nu.ac.bd/uploads/notices/ICT_1st_Center_List_pub_date_05112026.PDF",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "f1c40a569c693f96",
-    "source": "nu",
-    "code": "NU",
-    "name": "জাতীয় বিশ্ববিদ্যালয়",
-    "title": "২০২৫ সালের অনার্স ১ম বর্ষ ব্যবহারিক পরীক্ষা (প্রাণিবিদ্যা)-এর সংশোধিত কেন্দ্র তালিকা।",
-    "url": "https://www.nu.ac.bd/uploads/notices/Zoology_1st_Center_List_pub_date_05112026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "a65f2340b6b68d5d",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "আন্ডারগ্র্যাজুয়েট একাডেমিক ক্যালেন্ডার (সংশোধিত-১)",
-    "url": "https://www.duet.ac.bd/notice/academic-notices/2508/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9C%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%9F-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%BF%E0%A6%A4-%E0%A7%A7",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "95052cb5f11678e5",
-    "source": "butex",
-    "code": "BUTEX",
-    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
-    "title": "Admission Notice of 11th Batch (WPE, TEM Dept.) MSc in Textile Engineering",
-    "url": "https://www.butex.edu.bd/admission-notice-of-11-batch-wpe-tem-dept-msc-in-textile-engineering/",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "ca88fd63610faee0",
-    "source": "du",
-    "code": "DU",
-    "name": "University of Dhaka",
-    "title": "আগামী ১১ নভেম্বর থেকে ঢাবি আন্ডারগ্র্যাজুয়েট প্রোগ্রামে ভর্তির আবেদন শুরু",
-    "url": "https://www.du.ac.bd/du_post_details/news/29096",
-    "pdf": false,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "hstu2027exam0309",
-    "source": "hstu",
-    "code": "HSTU",
-    "name": "Hajee Mohammad Danesh Science and Technology University",
-    "title": "Admission Test Schedule 2027 (24–28 January 2027)",
-    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_03_09_26_notice.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
-  },
-  {
-    "id": "85dbb569cb41770c",
-    "source": "du",
-    "code": "DU",
-    "name": "University of Dhaka",
-    "title": "05 Nov এমফিল. পিএইচডি ও ডিবিএ প্রোগ্রামে ভর্তিচ্ছু প্রার্থীদের বিজ্ঞপ্তি 05 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29089",
-    "pdf": false,
-    "detectedAt": "2026-11-05T12:16:17.430Z"
   }
 ]
