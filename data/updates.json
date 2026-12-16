@@ -1,5 +1,15 @@
 [
   {
+    "id": "42082554e59001ad",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "বাউবি’র ওপেন স্কুল পরিচালিত এসএসসি (নিশ-৩) প্রোগ্রামের অংশীজনের সাথে ভর্তি বিষয়ক সেমিনার অনুষ্ঠিত",
+    "url": "https://www.bou.ac.bd/upload/newsevent/file/1884665497090788.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-16T08:01:32.870Z"
+  },
+  {
     "id": "e56b6f4b54f6100d",
     "source": "du",
     "code": "DU",
@@ -2986,16 +2996,6 @@
     "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
     "title": "5.png",
     "url": "https://admission.sust.edu.bd/web/gallery/5.png",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "6cc9b86883cb5fc2",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "6.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/6.png",
     "pdf": false,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
