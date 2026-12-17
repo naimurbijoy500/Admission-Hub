@@ -1,5 +1,75 @@
 [
   {
+    "id": "86b4c6ec499981b4",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "List of Eligible candidates for Admission Test 2025-2026 session, Dept. of HSS",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2599/List-of-Eligible-candidates-for-Admission-Test-2025-2026-session-Dept-of-HSS",
+    "pdf": false,
+    "detectedAt": "2026-12-17T14:21:53.934Z"
+  },
+  {
+    "id": "833879dd4b55fc61",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "পুনঃভর্তি বিজ্ঞপ্তিঃ Masters in Music (Professional), সংগীত বিভাগ, জগন্নাথ বিশ্ববিদ্যালয়",
+    "url": "https://jnu.ac.bd/assets/notice/4033e3c87caf459bb5f5da0424c88eaa.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-17T14:21:53.934Z"
+  },
+  {
+    "id": "19630133b058fbb4",
+    "source": "jkkniu",
+    "code": "JKKNIU",
+    "name": "জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়",
+    "title": "সংশোধিত ভর্তি বিজ্ঞপ্তি (Weekend MBA)",
+    "url": "https://www.jkkniu.edu.bd/notice/%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%BF%E0%A6%A4-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF-weekend-mba-6b239dc76ce97",
+    "pdf": false,
+    "detectedAt": "2026-12-17T14:21:53.934Z"
+  },
+  {
+    "id": "4bade8fcb85f1828",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Admission Cancellation Notice: BSc in Textile Engineering 52nd Batch",
+    "url": "https://www.butex.edu.bd/admission-cancellation-notice-bsc-in-textile-engineering-52nd-batch/",
+    "pdf": false,
+    "detectedAt": "2026-12-17T14:21:53.934Z"
+  },
+  {
+    "id": "9bdcfd82fde20b4a",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Admission Schedule Extension of MBA in Textiles Admission Test (Session-January, 2027)",
+    "url": "https://www.butex.edu.bd/admission-schedule-extension-of-mba-in-textiles-admission-test-session-january-2027/",
+    "pdf": false,
+    "detectedAt": "2026-12-17T14:21:53.934Z"
+  },
+  {
+    "id": "a50faf873705c99a",
+    "source": "butex",
+    "code": "BUTEX",
+    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
+    "title": "Admission Schedule Extension of MSc in Textile Engineering/ MSc in Sustainability in Textiles/ MSc in Fashion Merchandising and Retailing Program Session: 2027",
+    "url": "https://www.butex.edu.bd/admission-schedule-extension-of-msc-in-textile-engineering-msc-in-sustainability-in-textiles-msc-in-fashion-merchandising-and-retailing-program-session-2027/",
+    "pdf": false,
+    "detectedAt": "2026-12-17T14:21:53.934Z"
+  },
+  {
+    "id": "2c5b95860bc69abb",
+    "source": "bu",
+    "code": "BU",
+    "name": "বরিশাল বিশ্ববিদ্যালয় (ববি)",
+    "title": "ঢাকা বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার জন্য পরিবহন নোটিশ",
+    "url": "https://www.bu.ac.bd/notice/20261217-1797495426-6b239a82ea62a",
+    "pdf": false,
+    "detectedAt": "2026-12-17T14:21:53.934Z"
+  },
+  {
     "id": "42082554e59001ad",
     "source": "bou",
     "code": "BOU",
@@ -2927,76 +2997,6 @@
     "title": "B (বিজ্ঞান)",
     "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_rank_list_unit_b_sci_sort_by_roll.pdf",
     "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "8f9b3573d4929d26",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "B (মানবিক)",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_rank_list_unit_b_hum_sort_by_roll.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "a631c2b68567ba2a",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "B (ব্যবসা শিক্ষা)",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_rank_list_unit_b_bus_sort_by_roll.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "5ea4a02fdb7c9c07",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "1.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/1.png",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "d2578eec3fbbe069",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "2.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/2.png",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "1552658df8a14ecf",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "3.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/3.png",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "ef9218623e7cd5c8",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "4.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/4.png",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "f34e5ce11970b018",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "5.png",
-    "url": "https://admission.sust.edu.bd/web/gallery/5.png",
-    "pdf": false,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
 ]
