@@ -1,5 +1,45 @@
 [
   {
+    "id": "bf21f03134d1e842",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Time extension for admission of BA/BSS Program, 3 Years (January - June, Batch 2027) 2026-12-18",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884902347454828.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-18T11:19:34.738Z"
+  },
+  {
+    "id": "4ad5e1f712c47992",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Time extension for admission of CLP Program, Term 271 (January - June 2027) 2026-12-18",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884903855220258.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-18T11:19:34.738Z"
+  },
+  {
+    "id": "2b0ca5d561a953b1",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "List of Eligible Candidates for Admission Test in Ph. D / M Sc. Engg. / M Engg. / PGD in Energy Engineering",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2601/List-of-Eligible-Candidates-for-Admission-Test-in-Ph-D-M-Sc-Engg-M-Engg-PGD-in-Energy-Engineering",
+    "pdf": false,
+    "detectedAt": "2026-12-18T11:19:34.738Z"
+  },
+  {
+    "id": "6873c4165602d569",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Admission Notices",
+    "url": "https://www.duet.ac.bd/notice/admission-notices#postgraduate-admission-notices",
+    "pdf": false,
+    "detectedAt": "2026-12-18T11:19:34.738Z"
+  },
+  {
     "id": "79da1ebd9282210f",
     "source": "sust",
     "code": "SUST",
@@ -2957,46 +2997,6 @@
     "title": "Cancel",
     "url": "https://admission.sust.edu.bd/welcome",
     "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "d22b7f28477725cc",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "SPMA",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_SPMA_rank_list_sort_by_roll.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "b5d36adc8ab2c191",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "SCMA",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_SCMA_rank_list_sort_by_roll.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "134f092702b29a9f",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "Olympiad",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_OMA_rank_list_sort_by_roll.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "d17439706a7870ff",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "A1/A2",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_rank_list_unit_a1_sort_by_roll.pdf",
-    "pdf": true,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
 ]
