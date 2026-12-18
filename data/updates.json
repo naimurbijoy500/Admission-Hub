@@ -1,5 +1,25 @@
 [
   {
+    "id": "79da1ebd9282210f",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "admission.sust.edu.bd",
+    "url": "https://admission.sust.edu.bd/",
+    "pdf": false,
+    "detectedAt": "2026-12-18T05:14:47.048Z"
+  },
+  {
+    "id": "0da4ae767c134254",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Finally Selected Applicant List for Admission of MBA (Bangla) Program (12th Batch) 2026-12-17",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884879129381528.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-18T05:14:47.048Z"
+  },
+  {
     "id": "86b4c6ec499981b4",
     "source": "duet",
     "code": "DUET",
@@ -2976,26 +2996,6 @@
     "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
     "title": "A1/A2",
     "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_rank_list_unit_a1_sort_by_roll.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "f6b2d692ec911f71",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "A2 (আর্কিটেকচার)",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_rank_list_unit_a2_sort_by_roll.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "790150d7c818eb8b",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "B (বিজ্ঞান)",
-    "url": "https://suad-fs.sgp1.cdn.digitaloceanspaces.com/result/final_rank_list_unit_b_sci_sort_by_roll.pdf",
     "pdf": true,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
