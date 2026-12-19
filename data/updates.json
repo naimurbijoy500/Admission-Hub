@@ -1,5 +1,35 @@
 [
   {
+    "id": "cc308a7b396a2773",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "ঢাবি কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "url": "https://www.du.ac.bd/du_post_details/news/29564",
+    "pdf": false,
+    "detectedAt": "2026-12-19T11:58:55.856Z"
+  },
+  {
+    "id": "efe2655404805006",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "Admission Notice, Merit list & Waiting list for M.Sc. in CSE (Professional) Program, Spring-2027",
+    "url": "https://jnu.ac.bd/assets/notice/8e4ca8b95e3d9250f6d712a3d41cdd6d.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-19T11:58:55.856Z"
+  },
+  {
+    "id": "16c442ba6d6de846",
+    "source": "bu",
+    "code": "BU",
+    "name": "বরিশাল বিশ্ববিদ্যালয় (ববি)",
+    "title": "২০২৬-২৭ শিক্ষাবর্ষের ১ম বর্ষ স্নাতক (সম্মান) শ্রেণির “কলা, আইন ও সামাজিক বিজ্ঞান ইউনিট”-এর ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "url": "https://www.bu.ac.bd/news/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A7%A8%E0%A7%AD-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A6%AE-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%B8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E2%80%9C%E0%A6%95%E0%A6%B2%E0%A6%BE,-%E0%A6%86%E0%A6%87%E0%A6%A8-%E0%A6%93-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E2%80%9D-%E0%A6%8F%E0%A6%B0-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BF%E0%A6%A4",
+    "pdf": false,
+    "detectedAt": "2026-12-19T11:58:55.856Z"
+  },
+  {
     "id": "bf21f03134d1e842",
     "source": "bou",
     "code": "BOU",
@@ -2967,36 +2997,6 @@
     "title": "Calculators",
     "url": "https://admission.sust.edu.bd/calculatormodels.pdf",
     "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "428396f54d8f6e4a",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "Rank List",
-    "url": "https://admission.sust.edu.bd/admission-result",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "4564ea333eb095ee",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "Help",
-    "url": "https://admission.sust.edu.bd/helpdesk",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "e2d7862564c7a2be",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "Cancel",
-    "url": "https://admission.sust.edu.bd/welcome",
-    "pdf": false,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
 ]
