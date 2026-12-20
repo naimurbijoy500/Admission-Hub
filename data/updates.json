@@ -1,5 +1,45 @@
 [
   {
+    "id": "7049478c272faa83",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#1273767f7b61617b7d7c52616761663c777667",
+    "pdf": false,
+    "detectedAt": "2026-12-20T19:18:23.100Z"
+  },
+  {
+    "id": "9fac342b2ac1dd92",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#bddcd9d0d4ceced4d2d3fdcec8cec993d8d9c8",
+    "pdf": false,
+    "detectedAt": "2026-12-20T19:18:23.100Z"
+  },
+  {
+    "id": "99b73c7e77775d9d",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Notice for Admission Test (IICT)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2617/Notice-for-Admission-Test-IICT",
+    "pdf": false,
+    "detectedAt": "2026-12-20T19:18:23.100Z"
+  },
+  {
+    "id": "64c6002205a8151b",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "List of Eligible Candidates for Admission Test (IICT)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2616/List-of-Eligible-Candidates-for-Admission-Test-IICT",
+    "pdf": false,
+    "detectedAt": "2026-12-20T19:18:23.100Z"
+  },
+  {
     "id": "c10b813b60dcaec4",
     "source": "sust",
     "code": "SUST",
@@ -2957,46 +2997,6 @@
     "title": "Diploma Programs",
     "url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramDiploma.aspx",
     "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "9baa84e3240df07d",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Certificate Courses",
-    "url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram.aspx?ecat=0",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "ef4736e7de741cd1",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Extended%20Admission%20Notice%20(Jan-2027).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "2d2ffd0faa2dc45f",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MCSE%20(29-10-26).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "8b3c0635231c977a",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MCS%20(29-10-26).pdf",
-    "pdf": true,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
 ]
