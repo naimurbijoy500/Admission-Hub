@@ -1,5 +1,135 @@
 [
   {
+    "id": "c10b813b60dcaec4",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#0766636a6e74746e6869477472747329626372",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "0ca046a00fb7eb99",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "09754761ce21da2c",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#39585d54504a4a505657794a4c4a4d175c5d4c",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "4a558ff3d11fd492",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Admission Notices 10",
+    "url": "https://www.duet.ac.bd/notice/admission-notices",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "36006c75f487080a",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Revised List of Eligible Candidates for Admission Test(2025-2026) and Schedule (EEE)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2615/Revised-List-of-Eligible-Candidates-for-Admission-Test2025-2026-and-Schedule-EEE",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "cf9ab93af5f3dd69",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "PG Admission Test schedule (Revised), Session 2025-2026, Department of HSS, DUET, Gazipur",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2614/PG-Admission-Test-schedule-Revised-Session-2025-2026-Department-of-HSS-DUET-Gazipur",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "e8bf8c4210194c3e",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "List of Eligible Candidate for Admission Test (2025-2026) and Schedule (EEE)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2613/List-of-Eligible-Candidate-for-Admission-Test-2025-2026-and-Schedule-EEE",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "63e908ee00d150fb",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Provisionally Selected Candidates (M Sc. Engg & Ph. D) TE",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2612/Provisionally-Selected-Candidates-M-Sc-Engg-Ph-D-TE",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "9383d159603ad770",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Notice for Postgraduate Admission Test 2025-26 (Food Engg.)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2611/Notice-for-Postgraduate-Admission-Test-2025-26-Food-Engg",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "ce3f7d8dc58316fa",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "List of Eligible Candidates for Admission Test (M Sc./ M. Engg. & Ph. D in CSE)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2610/List-of-Eligible-Candidates-for-Admission-Test-M-Sc-M-Engg-Ph-D-in-CSE",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "6c345124df054ec3",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "PG Admission Test Syllabus for HSS, Session 2025-2026",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2609/PG-Admission-Test-Syllabus-for-HSS-Session-2025-2026",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "c4f2c9d695eb6ea6",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "List of Eligible Candidates for Admission Test (Math)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2608/List-of-Eligible-Candidates-for-Admission-Test-Math",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
+    "id": "97fc8d59bcf8c000",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Admission Test Notice (Chemistry)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2607/Admission-Test-Notice-Chemistry",
+    "pdf": false,
+    "detectedAt": "2026-12-20T14:29:25.881Z"
+  },
+  {
     "id": "33aa55ab1da8167b",
     "source": "duet",
     "code": "DUET",
@@ -2866,136 +2996,6 @@
     "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
     "title": "Download",
     "url": "https://admission.bup.edu.bd/Upload/Notices/MCS%20(29-10-26).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "6c91b02c8bf8dce7",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20circular%20-%20MPH%20Jan-2027.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "2b09c33810a93996",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/59-Admission%20Circular%20(MESM-2027)(For%20Website).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "66bb0935c2da2e59",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/LLM_Admission_Circular_29th_Batch_Compact-2.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "47bddc032a9e3c1e",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Notice%20(Jan-2027).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "180df84252aecb57",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MCSE.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "d64d3e572b1ce95d",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MCS.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "9d0de4b6c7ade463",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Circular%20of%20Masters%20in%20Information%20Systems%20Security%20(MISS)%20(Session%202026-2027).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "01f100203e9c739e",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Circular%20of%20Masters%20in%20Information%20&%20Communication%20Technology%20(MICT)%20(Session%202026-2027).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "4b8e0a2c9525ec9d",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Circular%20for%20MDS-Professional%202026-2027.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "a70a8789d4c9f471",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/20260831_1788165883.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "3168445a85cb7b1f",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/BUP_Scan_.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "f8ddba47bfd0c440",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Final%20Selected%20List%20of%20MBA%20(Professional),%20Session%20Sep-Dec%202026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "b7cfa9760cc7590a",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Written%20Test%20Result%20September-2026.pdf",
     "pdf": true,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
