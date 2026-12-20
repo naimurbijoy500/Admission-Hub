@@ -1,5 +1,15 @@
 [
   {
+    "id": "4d473f066c6609ce",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "Important Documents",
+    "url": "https://admission.sust.edu.bd/documents",
+    "pdf": false,
+    "detectedAt": "2026-12-20T01:53:41.084Z"
+  },
+  {
     "id": "cc308a7b396a2773",
     "source": "du",
     "code": "DU",
@@ -2987,16 +2997,6 @@
     "title": "Prospectus",
     "url": "https://admission.sust.edu.bd/documents/view/prospectus",
     "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "73b8e3f63933add5",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "Calculators",
-    "url": "https://admission.sust.edu.bd/calculatormodels.pdf",
-    "pdf": true,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
 ]
