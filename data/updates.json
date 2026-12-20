@@ -1,5 +1,25 @@
 [
   {
+    "id": "17f605230b2c82dc",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#08696c65617b7b616766487b7d7b7c266d6c7d",
+    "pdf": false,
+    "detectedAt": "2026-12-20T23:29:56.655Z"
+  },
+  {
+    "id": "5c752bd6270fd9ba",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#19787d74706a6a707677596a6c6a6d377c7d6c",
+    "pdf": false,
+    "detectedAt": "2026-12-20T23:29:56.655Z"
+  },
+  {
     "id": "7049478c272faa83",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
     "title": "Bachelors Programs",
     "url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramV3.aspx?ecat=4",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "f0d3e9ab5de17f8d",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Masters Programs",
-    "url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram.aspx?ecat=6",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "08ce82f2c65c2172",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Diploma Programs",
-    "url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramDiploma.aspx",
     "pdf": false,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
