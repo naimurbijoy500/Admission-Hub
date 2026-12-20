@@ -1,5 +1,55 @@
 [
   {
+    "id": "33aa55ab1da8167b",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Admission Test Schedule (Physics)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2605/Admission-Test-Schedule-Physics",
+    "pdf": false,
+    "detectedAt": "2026-12-20T08:03:07.091Z"
+  },
+  {
+    "id": "f777dd0c157cc0d7",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "গণিত বিভাগের এমএসসি (প্রফেশনাল প্রোগ্রাম)-এর ১১তম (স্প্রিং ২০২৭) ব্যাচের ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139507",
+    "pdf": false,
+    "detectedAt": "2026-12-20T08:03:07.091Z"
+  },
+  {
+    "id": "f705b2920f242766",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "ইংরেজি বিভাগের এমএ (প্রফেশনাল প্রোগ্রাম)-এর ২২তম (স্প্রিং ২০২৭) ব্যাচের ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139506",
+    "pdf": false,
+    "detectedAt": "2026-12-20T08:03:07.091Z"
+  },
+  {
+    "id": "73e6297b2246cf01",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "এমএসসি ইন ক্যামিস্ট্রি এন্ড কেমিক্যাল টেকনোলজি (প্রফেশনাল প্রোগ্রাম)-এর ১১তম ব্যাচের ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139505",
+    "pdf": false,
+    "detectedAt": "2026-12-20T08:03:07.091Z"
+  },
+  {
+    "id": "f3b1d2a6f94911ea",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "M.Sc. in Environment and Disaster Management (MEDM) প্রফেশনাল প্রোগ্রামের ফলাফল এবং ভর্তির নোটিশ",
+    "url": "https://jnu.ac.bd/assets/notice/edaad7bdd95de35fe2a4a48ab4359fb1.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-20T08:03:07.091Z"
+  },
+  {
     "id": "4d473f066c6609ce",
     "source": "sust",
     "code": "SUST",
@@ -2947,56 +2997,6 @@
     "title": "Download",
     "url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Written%20Test%20Result%20September-2026.pdf",
     "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "25fc61ba2700a19f",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/List%20of%20Eligible%20Candidates%20for%20Written%20Test%20MBA%20(Prof).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "f1263361e548f807",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MPH%20Admission%20Result%20(July-Dec%202026)%20B-9.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "b0f6f6d6356a8490",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/NOTICE%20FOR%20ADMISSION-Masters%20in%20Information%20and%20Communication%20Engineering%20(MICE)%20(Session%202025-2026).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "441469d98dea1ead",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/LLM_Admission_Circular_for%20LLM%20Prof%2028%20Batch.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "e454e21cf4015f46",
-    "source": "sust",
-    "code": "SUST",
-    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "Prospectus",
-    "url": "https://admission.sust.edu.bd/documents/view/prospectus",
-    "pdf": false,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
 ]
