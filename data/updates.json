@@ -1,5 +1,85 @@
 [
   {
+    "id": "59ad30c02b6f79e3",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "Admission Circular for Full-Time/Part-Time MPhil and PhD Programs (January–June 2027 Session)",
+    "url": "https://www.juniv.edu/discussion/18737",
+    "pdf": false,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
+    "id": "30831e950f3f0030",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#dfbebbb2b6acacb6b0b19facaaacabf1babbaa",
+    "pdf": false,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
+    "id": "dc4373bff60da553",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#7312171e1a00001a1c1d33000600075d161706",
+    "pdf": false,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
+    "id": "fe952522842f74d9",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৫ সালের বি.এসসি অনার্স ইন CSE, ECE, বিবিএ (প্রফেশনাল), THM, টিএসটি, থিয়েটার এন্ড মিডিয়া স্টাডিজ, অ্যারোনিক্যাল এন্ড এভিয়েশন সায়েন্স এবং বিবিএ ইন এভিয়েশন সায়েন্স প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_17483_pub_date_21122026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
+    "id": "11bbcb3ebcfbf350",
+    "source": "hstu",
+    "code": "HSTU",
+    "name": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "Undergraduate Admission Circular 2027",
+    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_2027.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
+    "id": "b4230920b669a2c9",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Admission Notices 2",
+    "url": "https://www.duet.ac.bd/notice/admission-notices",
+    "pdf": false,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
+    "id": "30e3c3841d9307bc",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Admission Notice (Math)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2619/Admission-Notice-Math",
+    "pdf": false,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
+    "id": "d1d2f675d07cdab5",
+    "source": "bu",
+    "code": "BU",
+    "name": "বরিশাল বিশ্ববিদ্যালয় (ববি)",
+    "title": "বরিশাল বিশ্ববিদ্যালয়ের কলা ও মানবিক অনুষদের দর্শন বিভাগের শিক্ষার্থীদের ২০২৫-২৬ শিক্ষাবর্ষে এমএ শ্রেণিতে ভর্তি নোটিশ",
+    "url": "https://www.bu.ac.bd/notice/20261217-1797849083-6b28fffbbd1c5",
+    "pdf": false,
+    "detectedAt": "2026-12-21T15:05:07.399Z"
+  },
+  {
     "id": "691a3ab92ea83d1e",
     "source": "sust",
     "code": "SUST",
@@ -2918,85 +2998,5 @@
     "url": "https://drive.google.com/file/d/1vDBIKPmFVMLH85MrmR-dCDLJyk0yjfCM/view?usp=sharing",
     "pdf": false,
     "detectedAt": "2026-11-08T05:56:42.712Z"
-  },
-  {
-    "id": "44f3528527c92d3a",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "07 Nov Master of Professional MIS (MPMIS) Program Call for Admission Notice 07 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29105",
-    "pdf": false,
-    "detectedAt": "2026-11-07T15:38:41.037Z"
-  },
-  {
-    "id": "5bb81071e48dbdc3",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MPH%20B-10%20Admission%20(Jan-June%202027).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-06T15:54:21.481Z"
-  },
-  {
-    "id": "eee725eebcac3d62",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "University of Rajshahi",
-    "url": "https://admission.ru.ac.bd/",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "1942361718cfd536",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "Admission Notices",
-    "url": "https://admission.ru.ac.bd/student/notices",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "66c8e73775d8ca9e",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "Application Guideline",
-    "url": "https://admission.ru.ac.bd/student/application-guideline",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "59aaffc019ce1a8e",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "Payment Instructions",
-    "url": "https://admission.ru.ac.bd/student/payment-instructions",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "fafceed0ec4d8c7e",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "Photo/Selfie Instructions",
-    "url": "https://admission.ru.ac.bd/student/photo-selfie-instructions",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "1e4e2ad34f970733",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "How To Apply",
-    "url": "https://admission.bup.edu.bd/Admission/HowToApply.aspx",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
   }
 ]
