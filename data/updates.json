@@ -1,5 +1,45 @@
 [
   {
+    "id": "691a3ab92ea83d1e",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#bfdedbd2d6ccccd6d0d1ffcccacccb91dadbca",
+    "pdf": false,
+    "detectedAt": "2026-12-21T05:30:51.807Z"
+  },
+  {
+    "id": "6591e54fb8b4b402",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#157471787c66667c7a7b55666066613b707160",
+    "pdf": false,
+    "detectedAt": "2026-12-21T05:30:51.807Z"
+  },
+  {
+    "id": "6af4f8a951b31973",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "List of Eligible Candidates for PG Admission Test 2026 to the Institute of Water and Environment (IWE",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2618/List-of-Eligible-Candidates-for-PG-Admission-Test-2026-to-the-Institute-of-Water-and-Environment-IWE",
+    "pdf": false,
+    "detectedAt": "2026-12-21T05:30:51.807Z"
+  },
+  {
+    "id": "56b96f3b03b06bfc",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "M.Sc. in Environment and Disaster Management (MEDM) Proessional Program-এর ভর্তি পরীক্ষার ফলাফল ও ভর্তির নোটিশ",
+    "url": "https://jnu.ac.bd/assets/notice/b8d3fd43dbaf07d9588ca2a07456b6f5.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-21T05:30:51.807Z"
+  },
+  {
     "id": "17f605230b2c82dc",
     "source": "sust",
     "code": "SUST",
@@ -2956,46 +2996,6 @@
     "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
     "title": "How To Apply",
     "url": "https://admission.bup.edu.bd/Admission/HowToApply.aspx",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "dc4f953a4c591867",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Exam Center Location",
-    "url": "https://admission.bup.edu.bd/ApplicationDocs/exam_center.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "c5aca01f52cb12e8",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "MPhil/PhD Programs",
-    "url": "https://chsr-admission.bup.edu.bd/Admission/Home",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "aa0795620bea8e78",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Apply (International Students)",
-    "url": "https://internationalstudents.bup.edu.bd/",
-    "pdf": false,
-    "detectedAt": "2026-11-05T19:59:18.651Z"
-  },
-  {
-    "id": "874b74ea6dde88b5",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Bachelors Programs",
-    "url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramV3.aspx?ecat=4",
     "pdf": false,
     "detectedAt": "2026-11-05T19:59:18.651Z"
   }
