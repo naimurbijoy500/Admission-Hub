@@ -1,5 +1,55 @@
 [
   {
+    "id": "5107e8ca1947854c",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "২০২৬-২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণিতে ভর্তি পরীক্ষার সময়সূচি ও নির্দেশিকা",
+    "url": "https://api.juadmission.org/storage/uploads/2026-2027/notice/notice_7_1797870850d923.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-21T22:36:32.457Z"
+  },
+  {
+    "id": "2d2fcaf5de27c16c",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#96f7f2fbffe5e5fff9f8d6e5e3e5e2b8f3f2e3",
+    "pdf": false,
+    "detectedAt": "2026-12-21T22:36:32.457Z"
+  },
+  {
+    "id": "be4a8436599e40c1",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#c4a5a0a9adb7b7adabaa84b7b1b7b0eaa1a0b1",
+    "pdf": false,
+    "detectedAt": "2026-12-21T22:36:32.457Z"
+  },
+  {
+    "id": "624e719bfbf97f34",
+    "source": "kuet",
+    "code": "KUET",
+    "name": "খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (কুয়েট)",
+    "title": "Undergraduate Admission",
+    "url": "https://admission.kuet.ac.bd/#foreign",
+    "pdf": false,
+    "detectedAt": "2026-12-21T22:36:32.457Z"
+  },
+  {
+    "id": "3daf95683eacbfec",
+    "source": "kuet",
+    "code": "KUET",
+    "name": "খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (কুয়েট)",
+    "title": "Postgraduate Admission",
+    "url": "https://www.kuet.ac.bd/pg",
+    "pdf": false,
+    "detectedAt": "2026-12-21T22:36:32.457Z"
+  },
+  {
     "id": "59ad30c02b6f79e3",
     "source": "ju",
     "code": "JU",
@@ -2948,55 +2998,5 @@
     "url": "https://www.ruet.ac.bd/notice/regarding-the-call-for-research-project-proposals-to-support-undergraduate-students-in-their-research-activities",
     "pdf": false,
     "detectedAt": "2026-11-08T13:19:19.157Z"
-  },
-  {
-    "id": "e9c8ee6ffa153a26",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "তওই কৌশল বিভাগের শিক্ষার্থীর ভর্তি বাতিল সংক্রান্ত অফিস আদেশ",
-    "url": "https://www.duet.ac.bd/notice/others/2524/%E0%A6%A4%E0%A6%93%E0%A6%87-%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%E0%A6%B0-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B2-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6",
-    "pdf": false,
-    "detectedAt": "2026-11-08T13:19:19.157Z"
-  },
-  {
-    "id": "9b9b213625dcf86e",
-    "source": "rub",
-    "code": "RUB",
-    "name": "রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ",
-    "title": "ভর্তি বিজ্ঞপ্তি (এমবিএ), ম্যানেজমেন্ট বিভাগ",
-    "url": "https://www.rub.ac.bd/assets/files/notice/282_2049.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-08T13:19:19.157Z"
-  },
-  {
-    "id": "e5369ab2e77e52e0",
-    "source": "rub",
-    "code": "RUB",
-    "name": "রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ",
-    "title": "পুনঃভর্তি বিজ্ঞপ্তি (এমএসএস), সমাজবিজ্ঞান বিভাগ",
-    "url": "https://www.rub.ac.bd/assets/files/notice/281_2018.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-08T13:19:19.157Z"
-  },
-  {
-    "id": "978b908ad1c0d8fc",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "08 Nov প্রফেশনাল মাস্টার অব পপুলেশন হেলথ (এমপিএইচ) প্রোগ্রাম (জানুয়ারি ২০২৭ সেমিস্টার) ভর্তি বিজ্ঞপ্তি 08 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29111",
-    "pdf": false,
-    "detectedAt": "2026-11-08T05:56:42.712Z"
-  },
-  {
-    "id": "01058250639dfcad",
-    "source": "kuet",
-    "code": "KUET",
-    "name": "খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (কুয়েট)",
-    "title": "Nov 04 Admission Notice for Postgraduate Programs – January Semester 2027 04 Nov, 2026",
-    "url": "https://drive.google.com/file/d/1vDBIKPmFVMLH85MrmR-dCDLJyk0yjfCM/view?usp=sharing",
-    "pdf": false,
-    "detectedAt": "2026-11-08T05:56:42.712Z"
   }
 ]
