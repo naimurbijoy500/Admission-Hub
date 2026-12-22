@@ -2,8 +2,8 @@
   "sources": {
     "gst-admission": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -11,10 +11,10 @@
     },
     "du": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
-      "linkCount": 22,
+      "linkCount": 23,
       "latest": [
         {
           "title": "Undergraduate Programs",
@@ -42,27 +42,27 @@
           "pdf": false
         },
         {
+          "title": "ঢাবি চারুকলা ইউনিট আন্ডারগ্র্যাজুয়েট প্রোগ্রামের ভর্তি পরীক্ষা অনুষ্ঠিত",
+          "url": "https://www.du.ac.bd/du_post_details/news/29598",
+          "pdf": false
+        },
+        {
           "title": "ঢাবি কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত",
           "url": "https://www.du.ac.bd/du_post_details/news/29564",
           "pdf": false
         },
         {
-          "title": "15 Dec এম.এস. ইন ডিজাস্টার সায়েন্স এন্ড ক্লাইমেট রেজিলিয়েন্স প্রোগ্রামের শূণ্য আসনে শিক্ষার্থী ভর্তি (নিয়মিত) 15 Dec, 2026",
-          "url": "https://www.du.ac.bd/du_post_details/notice/29544",
-          "pdf": false
-        },
-        {
-          "title": "10 Dec পোস্ট-ডক্টরাল প্রোগ্রামে ২০২৭-২০২৮ ভর্তির বিজ্ঞপ্তি (বিইউপি) 10 Dec, 2026",
-          "url": "https://www.du.ac.bd/du_post_details/notice/29464",
+          "title": "22 Dec Admission Notice for the Professional Masters in Disaster and Climate Resilience (PMDCR), 8th Batch (Session: 2026–2027, Winter Semester) 22 Dec, 2026",
+          "url": "https://www.du.ac.bd/du_post_details/notice/29593",
           "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-19T11:58:55.856Z"
+      "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "buet": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -70,8 +70,8 @@
     },
     "ru": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 10,
       "latest": [
@@ -120,8 +120,8 @@
     },
     "iu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 4,
       "latest": [
@@ -150,14 +150,14 @@
     },
     "sust": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 15,
       "latest": [
         {
           "title": "[email protected]",
-          "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#c3a2a7aeaab0b0aaacad83b0b6b0b7eda6a7b6",
+          "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#86e7e2ebeff5f5efe9e8c6f5f3f5f2a8e3e2f3",
           "pdf": false
         },
         {
@@ -196,35 +196,15 @@
           "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-22T03:53:48.427Z"
+      "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "bau": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
-      "linkCount": 6,
+      "linkCount": 2,
       "latest": [
-        {
-          "title": "Online Apply",
-          "url": "https://app.bau.edu.bd/ug_admission",
-          "pdf": false
-        },
-        {
-          "title": "Download Admission Form",
-          "url": "https://www.bau.edu.bd/ug_admission",
-          "pdf": false
-        },
-        {
-          "title": "Online Apply",
-          "url": "https://app.bau.edu.bd/msAdmissionForm",
-          "pdf": false
-        },
-        {
-          "title": "Undergraduate Adimission",
-          "url": "https://www.bau.edu.bd/main/undergraduate-adimission",
-          "pdf": false
-        },
         {
           "title": "Learn More",
           "url": "https://id.bau.edu.bd/section/undergraduate-admission-open-for-2025-2026-session",
@@ -240,8 +220,8 @@
     },
     "nu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 635,
       "latest": [
@@ -276,22 +256,22 @@
           "pdf": false
         },
         {
-          "title": "২০২৫ সালের বি.এসসি অনার্স ইন CSE, ECE, বিবিএ (প্রফেশনাল), THM, টিএসটি, থিয়েটার এন্ড মিডিয়া স্টাডিজ, অ্যারোনিক্যাল এন্ড এভিয়েশন সায়েন্স এবং বিবিএ ইন এভিয়েশন সায়েন্স প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
-          "url": "https://www.nu.ac.bd/uploads/notices/notice_17483_pub_date_21122026.pdf",
+          "title": "২০২৬ সালের সমন্বিত ১০ টি কোর্সের প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফরম পূরনের সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+          "url": "https://www.nu.ac.bd/uploads/notices/notice_17490_pub_date_22122026.pdf",
           "pdf": true
         },
         {
-          "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ১ম বর্ষ পরীক্ষার প্রকাশিত ফলাফলের উত্তরপত্র পুনঃমূল্যায়নের আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
-          "url": "https://www.nu.ac.bd/uploads/notices/notice_6176_pub_date_09122026.pdf",
+          "title": "২০২৫ সালের বি.এসসি অনার্স ইন CSE, ECE, বিবিএ (প্রফেশনাল), THM, টিএসটি, থিয়েটার এন্ড মিডিয়া স্টাডিজ, অ্যারোনিক্যাল এন্ড এভিয়েশন সায়েন্স এবং বিবিএ ইন এভিয়েশন সায়েন্স প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+          "url": "https://www.nu.ac.bd/uploads/notices/notice_17483_pub_date_21122026.pdf",
           "pdf": true
         }
       ],
-      "lastNewAt": "2026-12-21T15:05:07.399Z"
+      "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "bou": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 9,
       "latest": [
@@ -340,8 +320,8 @@
     },
     "ku": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -349,7 +329,7 @@
     },
     "bsmmu": {
       "ok": false,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
       "lastSuccess": "2026-12-14T05:01:42.477Z",
       "error": "Timed out",
       "linkCount": 0,
@@ -358,8 +338,8 @@
     },
     "cu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 12,
       "latest": [
@@ -408,8 +388,8 @@
     },
     "mbstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -417,8 +397,8 @@
     },
     "hstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 13,
       "latest": [
@@ -467,8 +447,8 @@
     },
     "pstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 7,
       "latest": [
@@ -512,8 +492,8 @@
     },
     "ju": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 11,
       "latest": [
@@ -539,7 +519,7 @@
         },
         {
           "title": "২০২৬-২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণিতে ভর্তি পরীক্ষার সময়সূচি ও নির্দেশিকা",
-          "url": "https://api.juadmission.org/storage/uploads/2026-2027/notice/notice_7_1797870850d923.pdf",
+          "url": "https://api.juadmission.org/storage/uploads/2026-2027/notice/notice_7_1797916487a976.pdf",
           "pdf": true
         },
         {
@@ -558,12 +538,12 @@
           "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-21T22:36:32.457Z"
+      "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "sau-dhaka": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -577,8 +557,8 @@
     },
     "kuet": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 8,
       "latest": [
@@ -627,8 +607,8 @@
     },
     "agri-admission": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -636,8 +616,8 @@
     },
     "bsmrau": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 10,
       "latest": [
@@ -686,8 +666,8 @@
     },
     "ruet": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 11,
       "latest": [
@@ -736,8 +716,8 @@
     },
     "jnu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -776,10 +756,10 @@
     },
     "duet": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
-      "linkCount": 18,
+      "linkCount": 14,
       "latest": [
         {
           "title": "Admission",
@@ -787,7 +767,7 @@
           "pdf": false
         },
         {
-          "title": "Admission Notices",
+          "title": "Admission Notices 3",
           "url": "https://www.duet.ac.bd/notice/admission-notices",
           "pdf": false
         },
@@ -822,12 +802,12 @@
           "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-21T15:05:07.399Z"
+      "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "jkkniu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 8,
       "latest": [
@@ -876,13 +856,13 @@
     },
     "ckruet-admission": {
       "ok": false,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
       "error": "getaddrinfo EAI_AGAIN admissionckruet.ac.bd"
     },
     "cvasu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -921,8 +901,8 @@
     },
     "sau-sylhet": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 4,
       "latest": [
@@ -951,8 +931,8 @@
     },
     "just": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -971,8 +951,8 @@
     },
     "cuet": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1006,10 +986,10 @@
     },
     "cou": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
-      "linkCount": 57,
+      "linkCount": 58,
       "latest": [
         {
           "title": "Admission",
@@ -1024,6 +1004,11 @@
         {
           "title": "ADMISSION ANNOUNCEMENT EMICT (WEEKEND PROGRAM)",
           "url": "https://www.cou.ac.bd/news-events-notices/565",
+          "pdf": false
+        },
+        {
+          "title": "22/Dec/2026 🚨 LAST CALL OF EMCS 17TH BATCH FOR ADMISSION! 🚨Applications for the Executive M.Sc. in Computer Science and Engineering.",
+          "url": "https://www.cou.ac.bd/news-events-notices/699",
           "pdf": false
         },
         {
@@ -1045,19 +1030,14 @@
           "title": "29/Sep/2026 পিএইচডি প্রোগ্রামে ভর্তিকৃত গবেষকদের ২য় কিস্তির ফেলোশীপের আবেদন সংক্রান্ত নোটিশ",
           "url": "https://www.cou.ac.bd/news-events-notices/663",
           "pdf": false
-        },
-        {
-          "title": "17/Sep/2026 এম এ প্রোগ্রামে ভর্তি পরীক্ষার ফলাফল (শিক্ষাবর্ষ – ২০২৪-২৫)",
-          "url": "https://www.cou.ac.bd/news-events-notices/651",
-          "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-15T16:45:28.940Z"
+      "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "pust": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 14,
       "latest": [
@@ -1106,8 +1086,8 @@
     },
     "bup": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 29,
       "latest": [
@@ -1156,8 +1136,8 @@
     },
     "nstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -1171,8 +1151,8 @@
     },
     "rmstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1180,8 +1160,8 @@
     },
     "brur": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1215,8 +1195,8 @@
     },
     "bu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 10,
       "latest": [
@@ -1265,8 +1245,8 @@
     },
     "bsmrmu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 11,
       "latest": [
@@ -1315,8 +1295,8 @@
     },
     "dgme-admission": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 3,
       "latest": [
@@ -1340,8 +1320,8 @@
     },
     "cmu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -1355,8 +1335,8 @@
     },
     "rub": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 9,
       "latest": [
@@ -1405,8 +1385,8 @@
     },
     "bdu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1440,8 +1420,8 @@
     },
     "kau": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 19,
       "latest": [
@@ -1490,8 +1470,8 @@
     },
     "bsfmstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -1510,8 +1490,8 @@
     },
     "bsmraau": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1519,8 +1499,8 @@
     },
     "shu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1528,13 +1508,13 @@
     },
     "bsmrstup": {
       "ok": false,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
       "error": "getaddrinfo ENOTFOUND www.bsmrstup.ac.bd"
     },
     "rmu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 9,
       "latest": [
@@ -1583,8 +1563,8 @@
     },
     "hau": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 16,
       "latest": [
@@ -1633,8 +1613,8 @@
     },
     "smu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -1648,10 +1628,10 @@
     },
     "butex": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
-      "linkCount": 6,
+      "linkCount": 7,
       "latest": [
         {
           "title": "Undergraduate Programs",
@@ -1682,14 +1662,19 @@
           "title": "Result of MSc in Textile Engineering Admission Test (Session-2027)",
           "url": "https://www.butex.edu.bd/result-of-msc-in-textile-engineering-admission-test-session-2027/",
           "pdf": false
+        },
+        {
+          "title": "Admission Cancellation Notice: BSc in Textile Engineering",
+          "url": "https://www.butex.edu.bd/admission-cancellation-notice-bsc-in-textile-engineering-8/",
+          "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-17T14:21:53.934Z"
+      "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "iau": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1723,13 +1708,13 @@
     },
     "bsmru": {
       "ok": false,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
       "error": "getaddrinfo EAI_AGAIN bsmru.ac.bd"
     },
     "gstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 15,
       "latest": [
@@ -1778,8 +1763,8 @@
     },
     "cstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -1798,8 +1783,8 @@
     },
     "sstu": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1807,8 +1792,8 @@
     },
     "kuriau": {
       "ok": true,
-      "lastChecked": "2026-12-22T03:53:48.427Z",
-      "lastSuccess": "2026-12-22T03:53:48.427Z",
+      "lastChecked": "2026-12-22T11:29:51.651Z",
+      "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": null,
       "linkCount": 3,
       "latest": [
@@ -1831,5 +1816,5 @@
       "lastNewAt": "2026-12-03T04:57:26.963Z"
     }
   },
-  "lastRun": "2026-12-22T03:53:48.427Z"
+  "lastRun": "2026-12-22T11:29:51.651Z"
 }
