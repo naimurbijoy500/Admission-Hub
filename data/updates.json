@@ -1,5 +1,25 @@
 [
   {
+    "id": "e6ed249966196308",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#a2c3c6cfcbd1d1cbcdcce2d1d7d1d68cc7c6d7",
+    "pdf": false,
+    "detectedAt": "2026-12-22T23:50:39.015Z"
+  },
+  {
+    "id": "c7d7328b0175f2f8",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#c0a1a4ada9b3b3a9afae80b3b5b3b4eea5a4b5",
+    "pdf": false,
+    "detectedAt": "2026-12-22T23:50:39.015Z"
+  },
+  {
     "id": "573e1173413b0638",
     "source": "sust",
     "code": "SUST",
@@ -2977,26 +2997,6 @@
     "title": "https://admission.eis.du.ac.bd",
     "url": "https://admission.eis.du.ac.bd/",
     "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "76103ef21c6c689f",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "লগইন open_in_new",
-    "url": "https://admission.eis.du.ac.bd/bn/b45de047fde9788cadae3cfe8e88dcc2",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "c55bd2908ac95e96",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MISS%20Admission%20Circular%20-2026.pdf",
-    "pdf": true,
     "detectedAt": "2026-11-11T07:44:32.610Z"
   }
 ]
