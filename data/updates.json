@@ -1,5 +1,35 @@
 [
   {
+    "id": "573e1173413b0638",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#d6b7b2bbbfa5a5bfb9b896a5a3a5a2f8b3b2a3",
+    "pdf": false,
+    "detectedAt": "2026-12-22T19:15:35.980Z"
+  },
+  {
+    "id": "641beef012561f43",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#8feeebe2e6fcfce6e0e1cffcfafcfba1eaebfa",
+    "pdf": false,
+    "detectedAt": "2026-12-22T19:15:35.980Z"
+  },
+  {
+    "id": "5705d6b52d857adf",
+    "source": "nu",
+    "code": "NU",
+    "name": "জাতীয় বিশ্ববিদ্যালয়",
+    "title": "২০২৫ সালের বি.এসসি (অনার্স) AMT, KMT, FDT ও বি.এড (অনার্স) ১ম বর্ষ ১ম সেমিস্টার এবং ২০২৪ সালের বিবিএ (প্রফেশনাল) ও বি.এড (অনার্স) ২য় বর্ষ ৪র্থ সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+    "url": "https://www.nu.ac.bd/uploads/notices/notice_17500_pub_date_22122026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-22T19:15:35.980Z"
+  },
+  {
     "id": "501fa27489ea8d88",
     "source": "du",
     "code": "DU",
@@ -2966,36 +2996,6 @@
     "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
     "title": "Download",
     "url": "https://admission.bup.edu.bd/Upload/Notices/MISS%20Admission%20Circular%20-2026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "4ccfbed5fa370b1a",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/MICT%20Admission%20Circular%20-2026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "23f6449b9cee28fe",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Admission circular and instruction of BEd Program (Batch: 2027) 2026-11-11",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1880828443927211.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "b4fa24c05ff3392e",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "List of primarily selected applicants for Viva-Voce of MBA Program, 241 Semester 2026-11-10",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1881544293924310.pdf",
     "pdf": true,
     "detectedAt": "2026-11-11T07:44:32.610Z"
   }
