@@ -1,5 +1,25 @@
 [
   {
+    "id": "eeb03487b57a0e9a",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#c3a2a7aeaab0b0aaacad83b0b6b0b7eda6a7b6",
+    "pdf": false,
+    "detectedAt": "2026-12-22T03:53:48.427Z"
+  },
+  {
+    "id": "02a4f4d42c97359d",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#2041444d495353494f4e60535553540e454455",
+    "pdf": false,
+    "detectedAt": "2026-12-22T03:53:48.427Z"
+  },
+  {
     "id": "5107e8ca1947854c",
     "source": "ju",
     "code": "JU",
@@ -2978,25 +2998,5 @@
     "url": "https://www.bu.ac.bd/notice/20261108-1794212650-6af1832a18971",
     "pdf": false,
     "detectedAt": "2026-11-09T11:25:58.858Z"
-  },
-  {
-    "id": "61b61d7ac69a560d",
-    "source": "ruet",
-    "code": "RUET",
-    "name": "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (রুয়েট)",
-    "title": "\"List of eligible candidates for the admission test of Ph.D. / M.Sc. / M. Engineering / PGD programs for the Fall Semester 2026 at IICT.\"",
-    "url": "https://www.ruet.ac.bd/notice/list-of-eligible-candidates-for-the-admission-test-of-phd-msc-m-engineering-pgd-programs-for-the-fall-semester-2026-at-iict",
-    "pdf": false,
-    "detectedAt": "2026-11-08T13:19:19.157Z"
-  },
-  {
-    "id": "d77c90d4a7fc7078",
-    "source": "ruet",
-    "code": "RUET",
-    "name": "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (রুয়েট)",
-    "title": "\"Regarding the call for research project proposals to support undergraduate students in their research activities.\"",
-    "url": "https://www.ruet.ac.bd/notice/regarding-the-call-for-research-project-proposals-to-support-undergraduate-students-in-their-research-activities",
-    "pdf": false,
-    "detectedAt": "2026-11-08T13:19:19.157Z"
   }
 ]
