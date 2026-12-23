@@ -1,5 +1,25 @@
 [
   {
+    "id": "d98a78a98b96d264",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#4021242d293333292f2e00333533346e252435",
+    "pdf": false,
+    "detectedAt": "2026-12-23T19:56:50.776Z"
+  },
+  {
+    "id": "32afcf221ea3f422",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#bbdadfd6d2c8c8d2d4d5fbc8cec8cf95dedfce",
+    "pdf": false,
+    "detectedAt": "2026-12-23T19:56:50.776Z"
+  },
+  {
     "id": "bb7e3114f8a02193",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "ঢাকা বিশ্ববিদ্যালয়",
     "title": "assignment বিজ্ঞান ইউনিট",
     "url": "https://admission.eis.du.ac.bd/bn/b45de047fde97gsg488cadae3cfe8e88dc01",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "4315008c462cba52",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "assignment কলা, আইন ও সামাজিক বিজ্ঞান ইউনিট",
-    "url": "https://admission.eis.du.ac.bd/bn/b45de047fde9788c53fradae3cfe8e88dc02",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "30b5cef5105a3556",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "assignment ব্যবসায় শিক্ষা ইউনিট",
-    "url": "https://admission.eis.du.ac.bd/bn/b45de047fde9788cad5h6esae3cfe8e88dc03",
     "pdf": false,
     "detectedAt": "2026-11-11T07:44:32.610Z"
   }
