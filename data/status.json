@@ -2,8 +2,8 @@
   "sources": {
     "gst-admission": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -11,8 +11,8 @@
     },
     "du": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 23,
       "latest": [
@@ -61,8 +61,8 @@
     },
     "buet": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -70,8 +70,8 @@
     },
     "ru": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 10,
       "latest": [
@@ -119,10 +119,10 @@
       "lastNewAt": "2026-12-07T15:11:39.674Z"
     },
     "iu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 4,
       "latest": [
         {
@@ -150,14 +150,14 @@
     },
     "sust": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 15,
       "latest": [
         {
           "title": "[email protected]",
-          "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#b6d7d2dbdfc5c5dfd9d8f6c5c3c5c298d3d2c3",
+          "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#1273767f7b61617b7d7c52616761663c777667",
           "pdf": false
         },
         {
@@ -196,12 +196,12 @@
           "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-23T05:55:54.543Z"
+      "lastNewAt": "2026-12-23T13:40:57.342Z"
     },
     "bau": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -240,8 +240,8 @@
     },
     "nu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 636,
       "latest": [
@@ -289,10 +289,10 @@
       "lastNewAt": "2026-12-22T19:15:35.980Z"
     },
     "bou": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 9,
       "latest": [
         {
@@ -340,8 +340,8 @@
     },
     "ku": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -349,7 +349,7 @@
     },
     "bsmmu": {
       "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
       "lastSuccess": "2026-12-14T05:01:42.477Z",
       "error": "Timed out",
       "linkCount": 0,
@@ -358,8 +358,8 @@
     },
     "cu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 12,
       "latest": [
@@ -408,18 +408,18 @@
     },
     "mbstu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
       "lastNewAt": null
     },
     "hstu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 13,
       "latest": [
         {
@@ -466,10 +466,10 @@
       "lastNewAt": "2026-12-21T15:05:07.399Z"
     },
     "pstu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 7,
       "latest": [
         {
@@ -512,8 +512,8 @@
     },
     "ju": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 11,
       "latest": [
@@ -561,10 +561,10 @@
       "lastNewAt": "2026-12-22T11:29:51.651Z"
     },
     "sau-dhaka": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 1,
       "latest": [
         {
@@ -577,8 +577,8 @@
     },
     "kuet": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 8,
       "latest": [
@@ -627,8 +627,8 @@
     },
     "agri-admission": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -636,7 +636,7 @@
     },
     "bsmrau": {
       "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
       "lastSuccess": "2026-12-22T23:50:39.015Z",
       "error": "Timed out",
       "linkCount": 10,
@@ -685,10 +685,10 @@
       "lastNewAt": "2026-11-12T12:39:43.205Z"
     },
     "ruet": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 11,
       "latest": [
         {
@@ -735,11 +735,11 @@
       "lastNewAt": "2026-12-08T16:38:42.520Z"
     },
     "jnu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
-      "linkCount": 6,
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
+      "linkCount": 4,
       "latest": [
         {
           "title": "Undergraduate Admission",
@@ -757,28 +757,18 @@
           "pdf": false
         },
         {
-          "title": "গণিত বিভাগের এমএসসি (প্রফেশনাল প্রোগ্রাম)-এর ১১তম (স্প্রিং ২০২৭) ব্যাচের ভর্তি পরীক্ষা অনুষ্ঠিত",
-          "url": "https://jnu.ac.bd/newsite/newsdetails/139507",
-          "pdf": false
-        },
-        {
           "title": "M.Sc. in Environment and Disaster Management (MEDM) Proessional Program-এর ভর্তি পরীক্ষার ফলাফল ও ভর্তির নোটিশ",
           "url": "https://jnu.ac.bd/assets/notice/b8d3fd43dbaf07d9588ca2a07456b6f5.pdf",
-          "pdf": true
-        },
-        {
-          "title": "Admission Notice, Merit list & Waiting list for M.Sc. in CSE (Professional) Program, Spring-2027",
-          "url": "https://jnu.ac.bd/assets/notice/8e4ca8b95e3d9250f6d712a3d41cdd6d.pdf",
           "pdf": true
         }
       ],
       "lastNewAt": "2026-12-21T05:30:51.807Z"
     },
     "duet": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 14,
       "latest": [
         {
@@ -787,7 +777,7 @@
           "pdf": false
         },
         {
-          "title": "Admission Notices",
+          "title": "Admission Notices 1",
           "url": "https://www.duet.ac.bd/notice/admission-notices",
           "pdf": false
         },
@@ -822,13 +812,13 @@
           "pdf": false
         }
       ],
-      "lastNewAt": "2026-12-22T11:29:51.651Z"
+      "lastNewAt": "2026-12-23T13:40:57.342Z"
     },
     "jkkniu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 8,
       "latest": [
         {
@@ -876,13 +866,13 @@
     },
     "ckruet-admission": {
       "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
       "error": "getaddrinfo EAI_AGAIN admissionckruet.ac.bd"
     },
     "cvasu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 6,
       "latest": [
@@ -920,10 +910,10 @@
       "lastNewAt": "2026-12-02T04:24:43.621Z"
     },
     "sau-sylhet": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 4,
       "latest": [
         {
@@ -951,8 +941,8 @@
     },
     "just": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -971,8 +961,8 @@
     },
     "cuet": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1005,10 +995,10 @@
       "lastNewAt": "2026-11-16T21:00:15.125Z"
     },
     "cou": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 58,
       "latest": [
         {
@@ -1056,8 +1046,8 @@
     },
     "pust": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 14,
       "latest": [
@@ -1106,8 +1096,8 @@
     },
     "bup": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 29,
       "latest": [
@@ -1155,10 +1145,10 @@
       "lastNewAt": "2026-12-15T16:45:28.940Z"
     },
     "nstu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 1,
       "latest": [
         {
@@ -1171,8 +1161,8 @@
     },
     "rmstu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1180,7 +1170,7 @@
     },
     "brur": {
       "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
       "lastSuccess": "2026-12-22T11:29:51.651Z",
       "error": "getaddrinfo EAI_AGAIN www.brur.ac.bd",
       "linkCount": 5,
@@ -1214,10 +1204,10 @@
       "lastNewAt": null
     },
     "bu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 10,
       "latest": [
         {
@@ -1264,10 +1254,10 @@
       "lastNewAt": "2026-12-21T15:05:07.399Z"
     },
     "bsmrmu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 11,
       "latest": [
         {
@@ -1315,8 +1305,8 @@
     },
     "dgme-admission": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 3,
       "latest": [
@@ -1339,10 +1329,10 @@
       "lastNewAt": "2026-11-25T09:50:15.945Z"
     },
     "cmu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 1,
       "latest": [
         {
@@ -1354,10 +1344,10 @@
       "lastNewAt": null
     },
     "rub": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 9,
       "latest": [
         {
@@ -1404,10 +1394,10 @@
       "lastNewAt": "2026-11-08T13:19:19.157Z"
     },
     "bdu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 5,
       "latest": [
         {
@@ -1439,10 +1429,10 @@
       "lastNewAt": "2026-12-15T16:45:28.940Z"
     },
     "kau": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 19,
       "latest": [
         {
@@ -1489,10 +1479,10 @@
       "lastNewAt": null
     },
     "bsfmstu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 2,
       "latest": [
         {
@@ -1509,18 +1499,18 @@
       "lastNewAt": "2026-12-08T16:38:42.520Z"
     },
     "bsmraau": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 0,
       "latest": [],
       "lastNewAt": null
     },
     "shu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1528,14 +1518,14 @@
     },
     "bsmrstup": {
       "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
       "error": "getaddrinfo ENOTFOUND www.bsmrstup.ac.bd"
     },
     "rmu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 9,
       "latest": [
         {
@@ -1582,10 +1572,10 @@
       "lastNewAt": "2026-12-13T13:21:52.175Z"
     },
     "hau": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 16,
       "latest": [
         {
@@ -1633,8 +1623,8 @@
     },
     "smu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 1,
       "latest": [
@@ -1647,10 +1637,10 @@
       "lastNewAt": null
     },
     "butex": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 7,
       "latest": [
         {
@@ -1693,8 +1683,8 @@
     },
     "iau": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 5,
       "latest": [
@@ -1728,14 +1718,14 @@
     },
     "bsmru": {
       "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
       "error": "getaddrinfo EAI_AGAIN bsmru.ac.bd"
     },
     "gstu": {
-      "ok": false,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-22T23:50:39.015Z",
-      "error": "Timed out",
+      "ok": true,
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
+      "error": null,
       "linkCount": 15,
       "latest": [
         {
@@ -1783,8 +1773,8 @@
     },
     "cstu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 2,
       "latest": [
@@ -1803,8 +1793,8 @@
     },
     "sstu": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 0,
       "latest": [],
@@ -1812,8 +1802,8 @@
     },
     "kuriau": {
       "ok": true,
-      "lastChecked": "2026-12-23T05:55:54.543Z",
-      "lastSuccess": "2026-12-23T05:55:54.543Z",
+      "lastChecked": "2026-12-23T13:40:57.342Z",
+      "lastSuccess": "2026-12-23T13:40:57.342Z",
       "error": null,
       "linkCount": 3,
       "latest": [
@@ -1836,5 +1826,5 @@
       "lastNewAt": "2026-12-03T04:57:26.963Z"
     }
   },
-  "lastRun": "2026-12-23T05:55:54.543Z"
+  "lastRun": "2026-12-23T13:40:57.342Z"
 }

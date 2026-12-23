@@ -1,5 +1,25 @@
 [
   {
+    "id": "bb7e3114f8a02193",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#5332373e3a20203a3c3d13202620277d363726",
+    "pdf": false,
+    "detectedAt": "2026-12-23T13:40:57.342Z"
+  },
+  {
+    "id": "a2b5b5c488178df4",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "PG admission notice of IPE Department",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2629/PG-admission-notice-of-IPE-Department",
+    "pdf": false,
+    "detectedAt": "2026-12-23T13:40:57.342Z"
+  },
+  {
     "id": "3e59dd995cfe4b28",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "ঢাকা বিশ্ববিদ্যালয়",
     "title": "assignment ব্যবসায় শিক্ষা ইউনিট",
     "url": "https://admission.eis.du.ac.bd/bn/b45de047fde9788cad5h6esae3cfe8e88dc03",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "d72ef79ad8fe65d1",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "assignment চারুকলা ইউনিট",
-    "url": "https://admission.eis.du.ac.bd/bn/b45de047fde97fsgfg8cadaghge3cfe8e88dc05",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "54b890ca9db81f12",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "assignment আই বি এ",
-    "url": "https://admission.eis.du.ac.bd/bn/b45de047fde973543hj88ae3cfe8e88dc06",
     "pdf": false,
     "detectedAt": "2026-11-11T07:44:32.610Z"
   }
