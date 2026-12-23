@@ -1,5 +1,25 @@
 [
   {
+    "id": "3e59dd995cfe4b28",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#b6d7d2dbdfc5c5dfd9d8f6c5c3c5c298d3d2c3",
+    "pdf": false,
+    "detectedAt": "2026-12-23T05:55:54.543Z"
+  },
+  {
+    "id": "ebd7e8f7582fcf40",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#1f7e7b72766c6c7670715f6c6a6c6b317a7b6a",
+    "pdf": false,
+    "detectedAt": "2026-12-23T05:55:54.543Z"
+  },
+  {
     "id": "e6ed249966196308",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "ঢাকা বিশ্ববিদ্যালয়",
     "title": "assignment আই বি এ",
     "url": "https://admission.eis.du.ac.bd/bn/b45de047fde973543hj88ae3cfe8e88dc06",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "84764967ba52cf7a",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "assignment খেলোয়াড়",
-    "url": "https://admission.eis.du.ac.bd/bn/6df4gn6ds4g9a7eg9as4d16b1d3j4d89f7j98q74as316sd",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "41ed92e00fff210d",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "https://admission.eis.du.ac.bd",
-    "url": "https://admission.eis.du.ac.bd/",
     "pdf": false,
     "detectedAt": "2026-11-11T07:44:32.610Z"
   }
