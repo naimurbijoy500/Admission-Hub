@@ -1,5 +1,35 @@
 [
   {
+    "id": "beb37e9dc3341f8a",
+    "source": "bup",
+    "code": "BUP",
+    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+    "title": "Download",
+    "url": "https://admission.bup.edu.bd/Upload/Notices/MDS%20Admission%20Test%20Result%202026-27(1).pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-24T06:14:32.889Z"
+  },
+  {
+    "id": "1aa5675a07367333",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#e48580898d97978d8b8aa497919790ca818091",
+    "pdf": false,
+    "detectedAt": "2026-12-24T06:14:32.889Z"
+  },
+  {
+    "id": "a11739be6d23a675",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#d4b5b0b9bda7a7bdbbba94a7a1a7a0fab1b0a1",
+    "pdf": false,
+    "detectedAt": "2026-12-24T06:14:32.889Z"
+  },
+  {
     "id": "ef9cde000b93186a",
     "source": "sust",
     "code": "SUST",
@@ -2968,35 +2998,5 @@
     "url": "https://cou.ac.bd/press-release/684",
     "pdf": false,
     "detectedAt": "2026-11-11T16:08:36.212Z"
-  },
-  {
-    "id": "28560385bee918f2",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "11 Nov ২০২৬-২০২৭ শিক্ষাবর্ষে আন্ডারগ্র্যাজুয়েট প্রোগ্রামে ভর্তি বিজ্ঞপ্তি 11 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29148",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "09acf65d54f49839",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "বাংলা",
-    "url": "https://admission.eis.du.ac.bd/bn/408b7c8ad06e4d9954fa2d948a01f508",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
-  },
-  {
-    "id": "934fbaf7203bff28",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "English",
-    "url": "https://admission.eis.du.ac.bd/en/408b7c8ad06e4d9954fa2d948a01f508",
-    "pdf": false,
-    "detectedAt": "2026-11-11T07:44:32.610Z"
   }
 ]
