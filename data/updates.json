@@ -1,5 +1,25 @@
 [
   {
+    "id": "e61ac68526501b88",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#89e8ede4e0fafae0e6e7c9fafcfafda7ecedfc",
+    "pdf": false,
+    "detectedAt": "2026-12-25T05:55:05.846Z"
+  },
+  {
+    "id": "f9df4776e12795dd",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#7213161f1b01011b1d1c32010701065c171607",
+    "pdf": false,
+    "detectedAt": "2026-12-25T05:55:05.846Z"
+  },
+  {
     "id": "4f4b694321426a9a",
     "source": "sust",
     "code": "SUST",
@@ -2978,25 +2998,5 @@
     "url": "https://www.bou.ac.bd/upload/notice/admission/1881738639123130.pdf",
     "pdf": true,
     "detectedAt": "2026-11-13T17:42:30.823Z"
-  },
-  {
-    "id": "cca5b86112dfbddd",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "Admission Notices 1",
-    "url": "https://admission.ru.ac.bd/student/notices",
-    "pdf": false,
-    "detectedAt": "2026-11-12T20:47:18.858Z"
-  },
-  {
-    "id": "0e30256b6836611e",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "12 Nov Professional Masters in International Relations (PMIR), 16th Batch ভর্তি বিজ্ঞপ্তি 12 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29161",
-    "pdf": false,
-    "detectedAt": "2026-11-12T12:39:43.205Z"
   }
 ]
