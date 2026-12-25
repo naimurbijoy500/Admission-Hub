@@ -1,5 +1,15 @@
 [
   {
+    "id": "4f4b694321426a9a",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#543530393d27273d3b3a14272127207a313021",
+    "pdf": false,
+    "detectedAt": "2026-12-25T00:11:56.493Z"
+  },
+  {
     "id": "0c6615eaab493294",
     "source": "sust",
     "code": "SUST",
@@ -2986,16 +2996,6 @@
     "name": "ঢাকা বিশ্ববিদ্যালয়",
     "title": "12 Nov Professional Masters in International Relations (PMIR), 16th Batch ভর্তি বিজ্ঞপ্তি 12 Nov, 2026",
     "url": "https://www.du.ac.bd/du_post_details/notice/29161",
-    "pdf": false,
-    "detectedAt": "2026-11-12T12:39:43.205Z"
-  },
-  {
-    "id": "0c744d41298ae551",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "সান্ধ্য মাস্টার্স (EMSS) প্রোগ্রামে ভর্তি বিজ্ঞপ্তি, সামাজিক বিজ্ঞান অনুষদ",
-    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%b8%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a7%8d%e0%a6%af-%e0%a6%ae%e0%a6%be%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%b8-emss-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%97-6/",
     "pdf": false,
     "detectedAt": "2026-11-12T12:39:43.205Z"
   }
