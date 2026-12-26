@@ -1,5 +1,25 @@
 [
   {
+    "id": "9798da42442bcdc8",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#cfaeaba2a6bcbca6a0a18fbcbabcbbe1aaabba",
+    "pdf": false,
+    "detectedAt": "2026-12-26T05:47:43.421Z"
+  },
+  {
+    "id": "e1419323812012fc",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#8aebeee7e3f9f9e3e5e4caf9fff9fea4efeeff",
+    "pdf": false,
+    "detectedAt": "2026-12-26T05:47:43.421Z"
+  },
+  {
     "id": "839579350bfa0f50",
     "source": "sust",
     "code": "SUST",
@@ -2978,25 +2998,5 @@
     "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%87%e0%a6%a8%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a6%bf%e0%a6%9f%e0%a6%bf%e0%a6%89%e0%a6%9f-%e0%a6%85%e0%a6%ac-%e0%a6%87%e0%a6%82%e0%a6%b2%e0%a6%bf%e0%a6%b6-%e0%a6%8f%e0%a6%a8%e0%a7%8d%e0%a6%a1-4/",
     "pdf": false,
     "detectedAt": "2026-11-15T10:47:15.440Z"
-  },
-  {
-    "id": "2b85c122b00ebdbd",
-    "source": "jnu",
-    "code": "JnU",
-    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
-    "title": "Admission Circular and Application Form of Masters in Public Administration and Governance (MPAG), Department of Public Administration, Spring-2027",
-    "url": "https://jnu.ac.bd/assets/notice/2d368a46e67f1f3eae578bd5edbf1c2b.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-15T10:47:15.440Z"
-  },
-  {
-    "id": "58439e631669afe8",
-    "source": "kuriau",
-    "code": "KuriAU",
-    "name": "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয়",
-    "title": "Admission",
-    "url": "https://kuriau.edu.bd/",
-    "pdf": false,
-    "detectedAt": "2026-11-14T19:08:50.884Z"
   }
 ]
