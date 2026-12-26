@@ -1,5 +1,25 @@
 [
   {
+    "id": "be6c0a8044843add",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#b3d2d7dedac0c0dadcddf3c0c6c0c79dd6d7c6",
+    "pdf": false,
+    "detectedAt": "2026-12-26T18:03:22.399Z"
+  },
+  {
+    "id": "8bbf46df2fc29ba4",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#c9a8ada4a0babaa0a6a789babcbabde7acadbc",
+    "pdf": false,
+    "detectedAt": "2026-12-26T18:03:22.399Z"
+  },
+  {
     "id": "b377158bda895199",
     "source": "du",
     "code": "DU",
@@ -2978,25 +2998,5 @@
     "url": "https://www.cuet.ac.bd/fsc",
     "pdf": false,
     "detectedAt": "2026-11-16T21:00:15.125Z"
-  },
-  {
-    "id": "30a9d846b4f21239",
-    "source": "cuet",
-    "code": "CUET",
-    "name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (চুয়েট)",
-    "title": "CUET Announces Date for 2026-27 Undergraduate Admission Test.",
-    "url": "https://www.cuet.ac.bd/news/208",
-    "pdf": false,
-    "detectedAt": "2026-11-16T21:00:15.125Z"
-  },
-  {
-    "id": "5665410896ee63d7",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Time Extension For Admission of MBA (Bangla) Program - 12th Batch 2026-11-16",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1882006103029500.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-16T11:09:12.938Z"
   }
 ]
