@@ -1,5 +1,25 @@
 [
   {
+    "id": "ed48c9ad2416fae9",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#d8b9bcb5b1ababb1b7b698abadabacf6bdbcad",
+    "pdf": false,
+    "detectedAt": "2026-12-26T21:45:18.010Z"
+  },
+  {
+    "id": "70c92d58ea0749b2",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#4223262f2b31312b2d2c02313731366c272637",
+    "pdf": false,
+    "detectedAt": "2026-12-26T21:45:18.010Z"
+  },
+  {
     "id": "be6c0a8044843add",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (চুয়েট)",
     "title": "Admission",
     "url": "https://www.cuet.ac.bd/admission",
-    "pdf": false,
-    "detectedAt": "2026-11-16T21:00:15.125Z"
-  },
-  {
-    "id": "909bc6a684b7b73b",
-    "source": "cuet",
-    "code": "CUET",
-    "name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (চুয়েট)",
-    "title": "Undergraduate",
-    "url": "https://www.cuet.ac.bd/student/undergraduate-student",
-    "pdf": false,
-    "detectedAt": "2026-11-16T21:00:15.125Z"
-  },
-  {
-    "id": "8ea233b3d4f9ff1f",
-    "source": "cuet",
-    "code": "CUET",
-    "name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (চুয়েট)",
-    "title": "Admission of Foreign Students",
-    "url": "https://www.cuet.ac.bd/fsc",
     "pdf": false,
     "detectedAt": "2026-11-16T21:00:15.125Z"
   }
