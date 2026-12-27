@@ -1,5 +1,25 @@
 [
   {
+    "id": "add939a1c336857d",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#f091949d998383999f9eb083858384de959485",
+    "pdf": false,
+    "detectedAt": "2026-12-27T16:07:23.665Z"
+  },
+  {
+    "id": "d07683a104a687f0",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#dbbabfb6b2a8a8b2b4b59ba8aea8aff5bebfae",
+    "pdf": false,
+    "detectedAt": "2026-12-27T16:07:23.665Z"
+  },
+  {
     "id": "2a813cdc8a9dfe2c",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
     "title": "Eligibility Result for M Sc. Engg. / M Engg. and Ph. D in ME",
     "url": "https://www.duet.ac.bd/notice/admission-notices/2543/Eligibility-Result-for-M-Sc-Engg-M-Engg-and-Ph-D-in-ME",
-    "pdf": false,
-    "detectedAt": "2026-11-17T13:18:47.667Z"
-  },
-  {
-    "id": "901314203f2129d5",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg. / M Engg. and Ph. D in EEE",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2542/Eligibility-Result-for-M-Sc-Engg-M-Engg-and-Ph-D-in-EEE",
-    "pdf": false,
-    "detectedAt": "2026-11-17T13:18:47.667Z"
-  },
-  {
-    "id": "c6390dc69f4e5871",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg. / M Engg. in CE",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2541/Eligibility-Result-for-M-Sc-Engg-M-Engg-in-CE",
     "pdf": false,
     "detectedAt": "2026-11-17T13:18:47.667Z"
   }
