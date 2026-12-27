@@ -1,5 +1,15 @@
 [
   {
+    "id": "ce8b9ad2b8c3d276",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#d9b8bdb4b0aaaab0b6b799aaacaaadf7bcbdac",
+    "pdf": false,
+    "detectedAt": "2026-12-27T01:28:39.781Z"
+  },
+  {
     "id": "ed48c9ad2416fae9",
     "source": "sust",
     "code": "SUST",
@@ -2986,16 +2996,6 @@
     "name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (চুয়েট)",
     "title": "Undergraduate Program",
     "url": "https://www.cuet.ac.bd/academic-information/undergraduate-studies",
-    "pdf": false,
-    "detectedAt": "2026-11-16T21:00:15.125Z"
-  },
-  {
-    "id": "cc82f23d18b1d987",
-    "source": "cuet",
-    "code": "CUET",
-    "name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (চুয়েট)",
-    "title": "Admission",
-    "url": "https://www.cuet.ac.bd/admission",
     "pdf": false,
     "detectedAt": "2026-11-16T21:00:15.125Z"
   }
