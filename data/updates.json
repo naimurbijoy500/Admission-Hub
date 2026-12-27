@@ -1,5 +1,15 @@
 [
   {
+    "id": "cdc730904eed702d",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#fc9d9891958f8f959392bc8f898f88d2999889",
+    "pdf": false,
+    "detectedAt": "2026-12-27T20:39:05.768Z"
+  },
+  {
     "id": "add939a1c336857d",
     "source": "sust",
     "code": "SUST",
@@ -2986,16 +2996,6 @@
     "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
     "title": "Eligibility Result for M Sc. Engg. / M Engg. and Ph. D in CSE",
     "url": "https://www.duet.ac.bd/notice/admission-notices/2544/Eligibility-Result-for-M-Sc-Engg-M-Engg-and-Ph-D-in-CSE",
-    "pdf": false,
-    "detectedAt": "2026-11-17T13:18:47.667Z"
-  },
-  {
-    "id": "23ff602a02526ceb",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg. / M Engg. and Ph. D in ME",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2543/Eligibility-Result-for-M-Sc-Engg-M-Engg-and-Ph-D-in-ME",
     "pdf": false,
     "detectedAt": "2026-11-17T13:18:47.667Z"
   }
