@@ -1,5 +1,45 @@
 [
   {
+    "id": "2a813cdc8a9dfe2c",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#3150555c584242585e5f71424442451f545544",
+    "pdf": false,
+    "detectedAt": "2026-12-27T08:46:19.775Z"
+  },
+  {
+    "id": "df90524ee8c06fb1",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#8cede8e1e5ffffe5e3e2ccfff9fff8a2e9e8f9",
+    "pdf": false,
+    "detectedAt": "2026-12-27T08:46:19.775Z"
+  },
+  {
+    "id": "df5e7393b15e1ce3",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "ভর্তি বাতিল সংক্রান্ত অফিস আদেশ",
+    "url": "https://www.duet.ac.bd/notice/academic-notices/2635/%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B2-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6",
+    "pdf": false,
+    "detectedAt": "2026-12-27T08:46:19.775Z"
+  },
+  {
+    "id": "ea37b3898cb5fc52",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ও দ্বিতীয় সমাবর্তন সুষ্ঠুভাবে আয়োজনের লক্ষ্যে শৃঙ্খলা ও নিরাপত্তা উপ-কমিটির সভা অনুষ্ঠিত",
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139533",
+    "pdf": false,
+    "detectedAt": "2026-12-27T08:46:19.775Z"
+  },
+  {
     "id": "ce8b9ad2b8c3d276",
     "source": "sust",
     "code": "SUST",
@@ -2958,45 +2998,5 @@
     "url": "https://www.duet.ac.bd/notice/admission-notices/2541/Eligibility-Result-for-M-Sc-Engg-M-Engg-in-CE",
     "pdf": false,
     "detectedAt": "2026-11-17T13:18:47.667Z"
-  },
-  {
-    "id": "3e40fd5281ce5d9c",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Admission Notices",
-    "url": "https://www.duet.ac.bd/notice/admission-notices#",
-    "pdf": false,
-    "detectedAt": "2026-11-17T13:18:47.667Z"
-  },
-  {
-    "id": "a52091888ebc94b2",
-    "source": "jnu",
-    "code": "JnU",
-    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
-    "title": "ভর্তি বিজ্ঞপ্তিঃ Masters in Music (Professional), সংগীত বিভাগ, জগন্নাথ বিশ্ববিদ্যালয়",
-    "url": "https://jnu.ac.bd/assets/notice/58c488fd76de17dcbf2b0a1ce0aa7de5.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-17T13:18:47.667Z"
-  },
-  {
-    "id": "a7db5fce3aaaaefa",
-    "source": "ju",
-    "code": "JU",
-    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
-    "title": "২০২৬–২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণিতে ভর্তি বিজ্ঞপ্তি",
-    "url": "https://www.juniv.edu/discussion/18670",
-    "pdf": false,
-    "detectedAt": "2026-11-16T21:00:15.125Z"
-  },
-  {
-    "id": "f3f2b947c2358fce",
-    "source": "cuet",
-    "code": "CUET",
-    "name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (চুয়েট)",
-    "title": "Undergraduate Program",
-    "url": "https://www.cuet.ac.bd/academic-information/undergraduate-studies",
-    "pdf": false,
-    "detectedAt": "2026-11-16T21:00:15.125Z"
   }
 ]
