@@ -1,5 +1,35 @@
 [
   {
+    "id": "6be49420d37e2139",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#3b5a5f565248485254557b484e484f155e5f4e",
+    "pdf": false,
+    "detectedAt": "2026-12-28T18:58:21.017Z"
+  },
+  {
+    "id": "0a3de62fa82513f4",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#4e2f2a23273d3d2721200e3d3b3d3a602b2a3b",
+    "pdf": false,
+    "detectedAt": "2026-12-28T18:58:21.017Z"
+  },
+  {
+    "id": "6ad5735b2708f6e9",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "List of Selected Applicants for Viva Voce of B.Sc in CSE Program, Session: 2025 - 2026 2026-12-28",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1885816183373675.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-28T18:58:21.017Z"
+  },
+  {
     "id": "07704d6ee3e0609b",
     "source": "sust",
     "code": "SUST",
@@ -2966,36 +2996,6 @@
     "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
     "title": "Eligibility Result for M Sc. Program in Chemistry",
     "url": "https://www.duet.ac.bd/notice/admission-notices/2548/Eligibility-Result-for-M-Sc-Program-in-Chemistry",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "c824ce5d16c2a38c",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg. / M Engg. in FE",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2547/Eligibility-Result-for-M-Sc-Engg-M-Engg-in-FE",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "34e23c46968b68a7",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg. / M Engg. in IPE",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2546/Eligibility-Result-for-M-Sc-Engg-M-Engg-in-IPE",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "cbcdb7e1e1b4593e",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg. / M Engg. and Ph. D in TE",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2545/Eligibility-Result-for-M-Sc-Engg-M-Engg-and-Ph-D-in-TE",
     "pdf": false,
     "detectedAt": "2026-11-17T22:18:46.098Z"
   }
