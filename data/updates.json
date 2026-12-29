@@ -1,5 +1,65 @@
 [
   {
+    "id": "8a6b3836bc5547fc",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "29 Dec ঢাকা বিশ্ববিদ্যালয়ের ২০২৬–২০২৭ শিক্ষাবর্ষের পিএইচ.ডি. (Ph.D.) প্রোগ্রামে ভর্তির বিজ্ঞপ্তি (জানুয়ারি–জুন)। 29 Dec, 2026",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29642",
+    "pdf": false,
+    "detectedAt": "2026-12-29T10:52:38.808Z"
+  },
+  {
+    "id": "91619e484635e1ed",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "29 Dec Admission Notice-MS in Biomedical Physics and Technology. 29 Dec, 2026",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29638",
+    "pdf": false,
+    "detectedAt": "2026-12-29T10:52:38.808Z"
+  },
+  {
+    "id": "c770c87795b324ab",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#48292c25213b3b212726083b3d3b3c662d2c3d",
+    "pdf": false,
+    "detectedAt": "2026-12-29T10:52:38.808Z"
+  },
+  {
+    "id": "a5a1d05bfde4951c",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#b2d3d6dfdbc1c1dbdddcf2c1c7c1c69cd7d6c7",
+    "pdf": false,
+    "detectedAt": "2026-12-29T10:52:38.808Z"
+  },
+  {
+    "id": "91bb337e007f0b85",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "পোস্টগ্র্যাজুয়েট প্রোগ্রামের ভর্তির ফি সংক্রান্ত বিজ্ঞপ্তি",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2642/%E0%A6%AA%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9C%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AB%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF",
+    "pdf": false,
+    "detectedAt": "2026-12-29T10:52:38.808Z"
+  },
+  {
+    "id": "662accc99cee0663",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Notice PG Admission 2026 (IPE Department)",
+    "url": "https://www.duet.ac.bd/notice/admission-notices/2641/Notice-PG-Admission-2026-IPE-Department",
+    "pdf": false,
+    "detectedAt": "2026-12-29T10:52:38.808Z"
+  },
+  {
     "id": "35e2a1bcdc6e6573",
     "source": "ju",
     "code": "JU",
@@ -2938,65 +2998,5 @@
     "url": "https://www.cou.ac.bd/news-events-notices/685",
     "pdf": false,
     "detectedAt": "2026-11-18T21:25:28.166Z"
-  },
-  {
-    "id": "570a4a7c8856413b",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/59-Admission%20Circular%20(MESM-2027)(Extended)(17-11-2026).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-18T13:05:59.092Z"
-  },
-  {
-    "id": "eded97c4d2ef5ae1",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-18T04:15:53.869Z"
-  },
-  {
-    "id": "405ea4248c1d0a20",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Masters Program (M Sc. /M. Engg. / (Water & Environment) and /M sc. /M in WEM)",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2553/Masters-Program-M-Sc-M-Engg-Water-Environment-and-M-sc-M-in-WEM",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "80f61927feeaa044",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg./M Engg. in ICT",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2552/Eligibility-Result-for-M-Sc-EnggM-Engg-in-ICT",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "388102a46cf968f4",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Engg./M Engg. in EE or PGD in IEE",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2551/Eligibility-Result-for-M-Sc-EnggM-Engg-in-EE-or-PGD-in-IEE",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "64d1dd9367007d79",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for Master's Program in HSS",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2550/Eligibility-Result-for-Masters-Program-in-HSS",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
   }
 ]
