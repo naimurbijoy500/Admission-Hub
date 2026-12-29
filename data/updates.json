@@ -1,5 +1,25 @@
 [
   {
+    "id": "35e2a1bcdc6e6573",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "Notice of Collection",
+    "url": "https://contact.{{domain}}/policies/privacy#notice",
+    "pdf": false,
+    "detectedAt": "2026-12-29T02:23:06.982Z"
+  },
+  {
+    "id": "e4d2b34e14869a51",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#7716131a1e04041e1819370402040359121302",
+    "pdf": false,
+    "detectedAt": "2026-12-29T02:23:06.982Z"
+  },
+  {
     "id": "6be49420d37e2139",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
     "title": "Eligibility Result for Master's Program in HSS",
     "url": "https://www.duet.ac.bd/notice/admission-notices/2550/Eligibility-Result-for-Masters-Program-in-HSS",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "1e180dd487b17f7a",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Program in Math",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2549/Eligibility-Result-for-M-Sc-Program-in-Math",
-    "pdf": false,
-    "detectedAt": "2026-11-17T22:18:46.098Z"
-  },
-  {
-    "id": "f002cb0c047a8a3c",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for M Sc. Program in Chemistry",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2548/Eligibility-Result-for-M-Sc-Program-in-Chemistry",
     "pdf": false,
     "detectedAt": "2026-11-17T22:18:46.098Z"
   }
