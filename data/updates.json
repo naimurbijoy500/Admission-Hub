@@ -1,5 +1,45 @@
 [
   {
+    "id": "8414f0ba694fb618",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "online course enrollment",
+    "url": "http://ww547.juniv-admission.org/kw-click",
+    "pdf": false,
+    "detectedAt": "2026-12-29T18:48:26.513Z"
+  },
+  {
+    "id": "f144e0fefc4cc844",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "Privacy policy",
+    "url": "https://tohealvra.com/privacy?dmn=juniv-admission.org&testId=32",
+    "pdf": false,
+    "detectedAt": "2026-12-29T18:48:26.513Z"
+  },
+  {
+    "id": "d60b9bb533eec3a6",
+    "source": "ju",
+    "code": "JU",
+    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "title": "Terms of Service",
+    "url": "https://tohealvra.com/terms?dmn=juniv-admission.org&testId=32",
+    "pdf": false,
+    "detectedAt": "2026-12-29T18:48:26.513Z"
+  },
+  {
+    "id": "e01f84baca422b68",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#741510191d07071d1b1a34070107005a111001",
+    "pdf": false,
+    "detectedAt": "2026-12-29T18:48:26.513Z"
+  },
+  {
     "id": "8a6b3836bc5547fc",
     "source": "du",
     "code": "DU",
@@ -2958,45 +2998,5 @@
     "url": "https://www.butex.edu.bd/re-admission-notice-of-b-sc-in-textile-engineering-l4-t2-session-2024-25/",
     "pdf": false,
     "detectedAt": "2026-11-19T12:58:55.624Z"
-  },
-  {
-    "id": "1cd54716072dc864",
-    "source": "rmu",
-    "code": "RMU",
-    "name": "রাজশাহী মেডিকেল বিশ্ববিদ্যালয়",
-    "title": "Result of B.Sc. in Nursing (Basic) 1st Year Examination, December-2025 (Old Curriculum)",
-    "url": "https://rmu.edu.bd/notices/result-of-b-sc-in-nursing-basic-1st-year-examination-december-2025-old-curriculum/",
-    "pdf": false,
-    "detectedAt": "2026-11-19T12:58:55.624Z"
-  },
-  {
-    "id": "d995a5a0169b820e",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Finally Selected Applicant List for Admission of MBA Program -241 Semester 2026-11-18",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1882185142528173.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-18T21:25:28.166Z"
-  },
-  {
-    "id": "046afd4e51a65524",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Admission circular and instruction of DCSA Program (261 Term), 2025-2026 2026-11-18",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1881462790862390.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-18T21:25:28.166Z"
-  },
-  {
-    "id": "c83ba5cb8662783e",
-    "source": "cou",
-    "code": "CoU",
-    "name": "কুমিল্লা বিশ্ববিদ্যালয় (কুবি)",
-    "title": "18/Nov/2026 ADMISSION ANNOUNCEMENT Master's in English (Weekend) Program",
-    "url": "https://www.cou.ac.bd/news-events-notices/685",
-    "pdf": false,
-    "detectedAt": "2026-11-18T21:25:28.166Z"
   }
 ]
