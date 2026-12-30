@@ -1,5 +1,45 @@
 [
   {
+    "id": "d7f21d107dd4af0a",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Revised Finally Selected Applicant List for admission of PGDMU program (9th Batch, 2026) 2026-12-30",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1885975669235001.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-30T07:52:55.445Z"
+  },
+  {
+    "id": "6a3957a2f6b8a414",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Extension date for admission of BFSN Program (Session 2025-2026, 1st Year, 7th Batch) from Waiting List. 2026-12-30",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1885975848494848.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-30T07:52:55.445Z"
+  },
+  {
+    "id": "4097756027452910",
+    "source": "bsmrau",
+    "code": "BSMRAU",
+    "name": "গাজীপুর কৃষি বিশ্ববিদ্যালয় (বিএসএমআরএইউ)",
+    "title": "Admission Announcement",
+    "url": "https://gau.edu.bd/dint/wp-content/uploads/sites/79/2026/10/GAU_International_UG_Admission_2026-29-10-2026.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-30T07:52:55.445Z"
+  },
+  {
+    "id": "d731a6887b43bd44",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "Academic Notices",
+    "url": "https://www.duet.ac.bd/notice/academic-notices#undergraduate-notices",
+    "pdf": false,
+    "detectedAt": "2026-12-30T07:52:55.445Z"
+  },
+  {
     "id": "6c2334b205779e0e",
     "source": "sust",
     "code": "SUST",
@@ -2958,45 +2998,5 @@
     "url": "https://gstu.edu.bd/dev/sidebar_items/uploaded_files/notices/Masters%20Admission%202024-2025%20Website2.pdf",
     "pdf": true,
     "detectedAt": "2026-11-22T11:15:46.166Z"
-  },
-  {
-    "id": "4ee3af469c26815d",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "ন্যাশনাল আন্ডারগ্র্যাজুয়েট উইমেন’স ম্যাথমেটিকস অলিম্পিয়াডে ঢাবি শিক্ষার্থীর প্রথম স্থান লাভ",
-    "url": "https://www.du.ac.bd/du_post_details/news/29259",
-    "pdf": false,
-    "detectedAt": "2026-11-20T20:10:17.604Z"
-  },
-  {
-    "id": "5e22f9207e170cc3",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "19 Nov সমুদ্রবিজ্ঞান বিভাগের এক বছর মেয়াদী মাস্টার অব ওশানোগ্রাফী প্রোগ্রামে (২০২৫-২০২৬ সেকশন) শূন্য আসনে শিক্ষার্থী ভর্তি 19 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29246",
-    "pdf": false,
-    "detectedAt": "2026-11-19T12:58:55.624Z"
-  },
-  {
-    "id": "ccc0cb4448e3557d",
-    "source": "bup",
-    "code": "BUP",
-    "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
-    "title": "Download",
-    "url": "https://admission.bup.edu.bd/Upload/Notices/Aprroved%20Candidate%20List-MBA(Prof).pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-19T12:58:55.624Z"
-  },
-  {
-    "id": "3a4e675460620a03",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Selected Applicant list for Viva-Voce of PGDMU program, Session 2026, 9th Batch 2026-11-19",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1882277783652668.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-19T12:58:55.624Z"
   }
 ]
