@@ -1,5 +1,25 @@
 [
   {
+    "id": "bd64ea50b397fa83",
+    "source": "hau",
+    "code": "HAU",
+    "name": "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়",
+    "title": "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়ে কৃষি গুচ্ছ পদ্ধতিরে ভর্তি পরিক্ষার সিট প্লান",
+    "url": "https://www.hau.ac.bd/notice/20261230064031-hbignj-krrishi-biswbidzalye-krrishi-gucch-pddhtire-vrti-prikshar-sit-plan/show",
+    "pdf": false,
+    "detectedAt": "2026-12-30T16:02:57.424Z"
+  },
+  {
+    "id": "a457ae84d1fe9fd4",
+    "source": "hau",
+    "code": "HAU",
+    "name": "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়",
+    "title": "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়ে কৃষি গুচ্ছ পদ্ধতিরে ভর্তি পরিক্ষার সিট প্লান",
+    "url": "https://hau.ac.bd/notice/20261230064031-hbignj-krrishi-biswbidzalye-krrishi-gucch-pddhtire-vrti-prikshar-sit-plan/show",
+    "pdf": false,
+    "detectedAt": "2026-12-30T16:02:57.424Z"
+  },
+  {
     "id": "d7f21d107dd4af0a",
     "source": "bou",
     "code": "BOU",
@@ -2976,26 +2996,6 @@
     "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
     "title": "Download",
     "url": "https://admission.bup.edu.bd/Upload/Notices/LLM%2029%20Batch%20Final%20Results.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-22T11:15:46.166Z"
-  },
-  {
-    "id": "b71a6f3e48c354ad",
-    "source": "nu",
-    "code": "NU",
-    "name": "জাতীয় বিশ্ববিদ্যালয়",
-    "title": "২০২৫ সালের অনার্স ১ম বর্ষ ব্যবহারিক পরীক্ষার নম্বর এন্ট্রির সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
-    "url": "https://www.nu.ac.bd/uploads/notices/notice_6225_pub_date_22112026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-22T11:15:46.166Z"
-  },
-  {
-    "id": "034af711f89e3841",
-    "source": "gstu",
-    "code": "GSTU",
-    "name": "গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "title": "উদ্ভিদবিজ্ঞান বিভাগে এম এস কোর্সে ভর্তি বিজ্ঞপ্তি",
-    "url": "https://gstu.edu.bd/dev/sidebar_items/uploaded_files/notices/Masters%20Admission%202024-2025%20Website2.pdf",
     "pdf": true,
     "detectedAt": "2026-11-22T11:15:46.166Z"
   }
