@@ -1,5 +1,65 @@
 [
   {
+    "id": "3878f6e06232d6dc",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "31 Dec এম.ফিল.প্রোগ্রামে (২০২৭-২০২৮ শিক্ষাবর্ষ) ভর্তি ও বৃত্তি 31 Dec, 2026",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29679",
+    "pdf": false,
+    "detectedAt": "2026-12-31T10:45:31.594Z"
+  },
+  {
+    "id": "73fe6b84f4478d66",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#345550595d47475d5b5a74474147401a515041",
+    "pdf": false,
+    "detectedAt": "2026-12-31T10:45:31.594Z"
+  },
+  {
+    "id": "d28925c108993846",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#8eefeae3e7fdfde7e1e0cefdfbfdfaa0ebeafb",
+    "pdf": false,
+    "detectedAt": "2026-12-31T10:45:31.594Z"
+  },
+  {
+    "id": "0cb58c1c4ab248b3",
+    "source": "bou",
+    "code": "BOU",
+    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "title": "Selected Applicant List for Admission of LLM Program, Session 2025-2026 2026-12-31",
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1886079827461325.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-31T10:45:31.594Z"
+  },
+  {
+    "id": "95b04bad486abf65",
+    "source": "duet",
+    "code": "DUET",
+    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
+    "title": "আন্ডারগ্র্যাজুয়েট একাডেমিক ক্যালেন্ডার",
+    "url": "https://www.duet.ac.bd/notice/academic-notices/2652/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9C%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%9F-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0",
+    "pdf": false,
+    "detectedAt": "2026-12-31T10:45:31.594Z"
+  },
+  {
+    "id": "e84e851b43c9c1fd",
+    "source": "jnu",
+    "code": "JnU",
+    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের ইউনিট-এ ভর্তি পরীক্ষা উপলক্ষ্যে পরিবহন সংক্রান্ত বিজ্ঞপ্তি",
+    "url": "https://jnu.ac.bd/assets/notice/913a1c99e7800dbb566dc45cde05a2bf.pdf",
+    "pdf": true,
+    "detectedAt": "2026-12-31T10:45:31.594Z"
+  },
+  {
     "id": "817ee237eb6302ab",
     "source": "sust",
     "code": "SUST",
@@ -2938,65 +2998,5 @@
     "url": "https://www.bou.ac.bd/upload/notice/admission/1882637527774790.pdf",
     "pdf": true,
     "detectedAt": "2026-11-23T20:10:32.357Z"
-  },
-  {
-    "id": "fdcd2d2f01a4d832",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Undergraduate Curriculum Design on Outcome-Based Education for Electrical and Electronic Engineering",
-    "url": "https://www.duet.ac.bd/notice/others/2565/Undergraduate-Curriculum-Design-on-Outcome-Based-Education-for-Electrical-and-Electronic-Engineering",
-    "pdf": false,
-    "detectedAt": "2026-11-23T20:10:32.357Z"
-  },
-  {
-    "id": "cede9ea66046c3d9",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "পিজিডিএড (বি এড সমমান)-২৯ তম ব্যাচ (সেশন: জানুয়ার’ ২০২৭-ডিসেম্বর’ ২০২৭) ও এমএড (সান্ধ্যকালীন) ১০ তম ব্যাচ (সেশন: জানুয়ার’ ২০২৭-ডিসেম্বর’ ২০২৭) প্রোগ্রামে ভর্তি বিজ্ঞপ্তি",
-    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf-%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%be%e0%a6%a8-%e0%a7%a8%e0%a7%af-%e0%a6%a4%e0%a6%ae/",
-    "pdf": false,
-    "detectedAt": "2026-11-23T07:45:39.308Z"
-  },
-  {
-    "id": "d1d81ed9da8e5ddc",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "Admission Notices 2",
-    "url": "https://admission.ru.ac.bd/student/notices",
-    "pdf": false,
-    "detectedAt": "2026-11-23T00:17:02.949Z"
-  },
-  {
-    "id": "b8c05d2eb9c70ff7",
-    "source": "ju",
-    "code": "JU",
-    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
-    "title": "Bachelor (Honours) Admission",
-    "url": "http://admission.juniv.edu/",
-    "pdf": false,
-    "detectedAt": "2026-11-22T18:32:08.949Z"
-  },
-  {
-    "id": "1532be38a53e3902",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Masters Program (MA in ELT/ M.Sc. in Economics/ MBA)",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2562/Masters-Program-MA-in-ELT-MSc-in-Economics-MBA",
-    "pdf": false,
-    "detectedAt": "2026-11-22T18:32:08.949Z"
-  },
-  {
-    "id": "2b6028f7ac491c1f",
-    "source": "duet",
-    "code": "DUET",
-    "name": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (ডুয়েট)",
-    "title": "Eligibility Result for Masters Program or M.Phil or Ph.D Progam in Mathematics",
-    "url": "https://www.duet.ac.bd/notice/admission-notices/2561/Eligibility-Result-for-Masters-Program-or-MPhil-or-PhD-Progam-in-Mathematics",
-    "pdf": false,
-    "detectedAt": "2026-11-22T18:32:08.949Z"
   }
 ]
