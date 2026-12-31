@@ -1,5 +1,35 @@
 [
   {
+    "id": "ca1cdbd547f632f7",
+    "source": "du",
+    "code": "DU",
+    "name": "ঢাকা বিশ্ববিদ্যালয়",
+    "title": "ঢাবি এম.ফিল. প্রোগ্রামে ভর্তির আবেদনপত্র আহ্বান",
+    "url": "https://www.du.ac.bd/du_post_details/news/29685",
+    "pdf": false,
+    "detectedAt": "2026-12-31T18:41:25.128Z"
+  },
+  {
+    "id": "6ca01585aa237f6c",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#0667626b6f75756f6968467573757228636273",
+    "pdf": false,
+    "detectedAt": "2026-12-31T18:41:25.128Z"
+  },
+  {
+    "id": "499b31b6ef4c4278",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#38595c55514b4b515756784b4d4b4c165d5c4d",
+    "pdf": false,
+    "detectedAt": "2026-12-31T18:41:25.128Z"
+  },
+  {
     "id": "3878f6e06232d6dc",
     "source": "du",
     "code": "DU",
@@ -2968,35 +2998,5 @@
     "url": "https://www.bou.ac.bd/upload/notice/admission/1881640188704198.pdf",
     "pdf": true,
     "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "6899a3a310adcacd",
-    "source": "hau",
-    "code": "HAU",
-    "name": "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়",
-    "title": "Bachelor (Honours) Admission",
-    "url": "https://www.hau.ac.bd/bachelor-admission",
-    "pdf": false,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "8d5857a783763559",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "ঢাবি আন্ডারগ্র্যাজুয়েট প্রোগ্রামে ভর্তি আবেদনের সময়সীমা বৃদ্ধি",
-    "url": "https://www.du.ac.bd/du_post_details/news/29279",
-    "pdf": false,
-    "detectedAt": "2026-11-23T20:10:32.357Z"
-  },
-  {
-    "id": "e16b3208c5e46beb",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Finally Selected Applicant List for Admission of BFSN Program (Session: 2025 - 2026), 7th Batch 2026-11-23",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1882637527774790.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-23T20:10:32.357Z"
   }
 ]
