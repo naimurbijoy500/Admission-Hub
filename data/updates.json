@@ -1,5 +1,25 @@
 [
   {
+    "id": "817ee237eb6302ab",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#6c0d0801051f1f0503022c1f191f1842090819",
+    "pdf": false,
+    "detectedAt": "2026-12-31T02:37:34.770Z"
+  },
+  {
+    "id": "e2efe04ae1b33055",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#1b7a7f767268687274755b686e686f357e7f6e",
+    "pdf": false,
+    "detectedAt": "2026-12-31T02:37:34.770Z"
+  },
+  {
     "id": "fad1b29b6b43958c",
     "source": "sust",
     "code": "SUST",
@@ -2978,25 +2998,5 @@
     "url": "https://www.duet.ac.bd/notice/admission-notices/2561/Eligibility-Result-for-Masters-Program-or-MPhil-or-PhD-Progam-in-Mathematics",
     "pdf": false,
     "detectedAt": "2026-11-22T18:32:08.949Z"
-  },
-  {
-    "id": "84ffaa5dedaaca79",
-    "source": "ju",
-    "code": "JU",
-    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
-    "title": "Admission",
-    "url": "https://juadmission.org/",
-    "pdf": false,
-    "detectedAt": "2026-11-22T11:15:46.166Z"
-  },
-  {
-    "id": "5248464906d33f01",
-    "source": "ju",
-    "code": "JU",
-    "name": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
-    "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে স্নাতক (সম্মান) শ্রেণিতে প্রথম বর্ষের ভর্তি পরীক্ষার অনলাইন রেজিস্ট্রেশন শুরু",
-    "url": "https://www.juniv.edu/discussion/18676",
-    "pdf": false,
-    "detectedAt": "2026-11-22T11:15:46.166Z"
   }
 ]
