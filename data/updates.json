@@ -1,5 +1,25 @@
 [
   {
+    "id": "f63ccfd41f4037bc",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#3e5f5a53574d4d5751507e4d4b4d4a105b5a4b",
+    "pdf": false,
+    "detectedAt": "2027-01-01T08:11:44.497Z"
+  },
+  {
+    "id": "7f4cc6387714b7d2",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#650401080c16160c0a0b25161016114b000110",
+    "pdf": false,
+    "detectedAt": "2027-01-01T08:11:44.497Z"
+  },
+  {
     "id": "f3e6ca37c5a97f59",
     "source": "sust",
     "code": "SUST",
@@ -2977,26 +2997,6 @@
     "title": "Admission Notices 1 new notices",
     "url": "https://admission.ru.ac.bd/student/notices",
     "pdf": false,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "9bf6c49788b9a080",
-    "source": "nu",
-    "code": "NU",
-    "name": "জাতীয় বিশ্ববিদ্যালয়",
-    "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার প্রধান পরীক্ষক, পরীক্ষক ও নিরীক্ষকগণের বিল বিবরণী অনলাইনে এন্ট্রি সংক্রান্ত বিজ্ঞপ্তি।",
-    "url": "https://www.nu.ac.bd/uploads/notices/notice_6226_pub_date_24112026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "bb6de8b8a9a36321",
-    "source": "nu",
-    "code": "NU",
-    "name": "জাতীয় বিশ্ববিদ্যালয়",
-    "title": "২০২৫ সালের অনার্স ১ম বর্ষ ব্যবহারিক পরীক্ষার অন্তঃপরীক্ষক ও বহিঃপরীক্ষকগণের বিল অনলাইনে এন্ট্রি প্রদান সংক্রান্ত জরুরি বিজ্ঞপ্তি।",
-    "url": "https://www.nu.ac.bd/uploads/notices/notice_6227_pub_date_24112026.pdf",
-    "pdf": true,
     "detectedAt": "2026-11-24T15:50:29.778Z"
   }
 ]
