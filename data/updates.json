@@ -1,5 +1,15 @@
 [
   {
+    "id": "f3e6ca37c5a97f59",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#49282d24203a3a202627093a3c3a3d672c2d3c",
+    "pdf": false,
+    "detectedAt": "2027-01-01T00:28:20.771Z"
+  },
+  {
     "id": "ca1cdbd547f632f7",
     "source": "du",
     "code": "DU",
@@ -2986,16 +2996,6 @@
     "name": "জাতীয় বিশ্ববিদ্যালয়",
     "title": "২০২৫ সালের অনার্স ১ম বর্ষ ব্যবহারিক পরীক্ষার অন্তঃপরীক্ষক ও বহিঃপরীক্ষকগণের বিল অনলাইনে এন্ট্রি প্রদান সংক্রান্ত জরুরি বিজ্ঞপ্তি।",
     "url": "https://www.nu.ac.bd/uploads/notices/notice_6227_pub_date_24112026.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "034dc43a525b2cfe",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Admission circular of Certificate in Preliminary Chinese Language (CPCL) Program (January - June 2027) 2026-11-24",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1881640188704198.pdf",
     "pdf": true,
     "detectedAt": "2026-11-24T15:50:29.778Z"
   }
