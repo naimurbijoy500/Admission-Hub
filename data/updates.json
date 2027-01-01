@@ -1,5 +1,25 @@
 [
   {
+    "id": "5e9ecc7cb885abda",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#2f4e4b42465c5c4640416f5c5a5c5b014a4b5a",
+    "pdf": false,
+    "detectedAt": "2027-01-01T16:38:57.823Z"
+  },
+  {
+    "id": "dd10fcc92fa8a85b",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#a1c0c5ccc8d2d2c8cecfe1d2d4d2d58fc4c5d4",
+    "pdf": false,
+    "detectedAt": "2027-01-01T16:38:57.823Z"
+  },
+  {
     "id": "f63ccfd41f4037bc",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "ঢাকা বিশ্ববিদ্যালয়",
     "title": "24 Nov Professional Masters in Artifical Intelligence and Data Engineering (PMAIDE) প্রোগ্রামর জানুয়ারী-২০২৭ সেমিস্টারে (৩য় ব্যাচ) ভর্তি বিজ্ঞপ্তি 24 Nov, 2026",
     "url": "https://www.du.ac.bd/du_post_details/notice/29287",
-    "pdf": false,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "db5781caa9424a8d",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "University of Rajshahi Undergraduate Admission 2026-2027",
-    "url": "https://admission.ru.ac.bd/",
-    "pdf": false,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "6040c0419295f1c3",
-    "source": "ru",
-    "code": "RU",
-    "name": "রাজশাহী বিশ্ববিদ্যালয়",
-    "title": "Admission Notices 1 new notices",
-    "url": "https://admission.ru.ac.bd/student/notices",
     "pdf": false,
     "detectedAt": "2026-11-24T15:50:29.778Z"
   }
