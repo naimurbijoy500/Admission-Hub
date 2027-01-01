@@ -1,5 +1,25 @@
 [
   {
+    "id": "bfab9271d97f8afb",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#ccada8a1a5bfbfa5a3a28cbfb9bfb8e2a9a8b9",
+    "pdf": false,
+    "detectedAt": "2027-01-01T22:42:53.286Z"
+  },
+  {
+    "id": "9f88682554b582d9",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#58393c35312b2b313736182b2d2b2c763d3c2d",
+    "pdf": false,
+    "detectedAt": "2027-01-01T22:42:53.286Z"
+  },
+  {
     "id": "5e9ecc7cb885abda",
     "source": "sust",
     "code": "SUST",
@@ -2978,25 +2998,5 @@
     "url": "https://uftb.ac.bd/uploads/topics/17955791289748.pdf",
     "pdf": true,
     "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "556f358c68ca01f8",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "24 Nov Professional Masters in Information and Cyber Security (PMICS) প্রোগ্রামর জানুয়ারী-২০২৭ সেমিস্টারে (৩য় ব্যাচ) ভর্তি বিজ্ঞপ্তি 24 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29288",
-    "pdf": false,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
-  },
-  {
-    "id": "911b87ffedfe4c98",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "24 Nov Professional Masters in Artifical Intelligence and Data Engineering (PMAIDE) প্রোগ্রামর জানুয়ারী-২০২৭ সেমিস্টারে (৩য় ব্যাচ) ভর্তি বিজ্ঞপ্তি 24 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29287",
-    "pdf": false,
-    "detectedAt": "2026-11-24T15:50:29.778Z"
   }
 ]
