@@ -1,5 +1,45 @@
 [
   {
+    "id": "8ac599c951871cfc",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#3756535a5e44445e5859774442444319525342",
+    "pdf": false,
+    "detectedAt": "2027-01-02T18:18:54.429Z"
+  },
+  {
+    "id": "40eedbca380d0059",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#d5b4b1b8bca6a6bcbabb95a6a0a6a1fbb0b1a0",
+    "pdf": false,
+    "detectedAt": "2027-01-02T18:18:54.429Z"
+  },
+  {
+    "id": "56e808ed752197e9",
+    "source": "bsmrau",
+    "code": "BSMRAU",
+    "name": "গাজীপুর কৃষি বিশ্ববিদ্যালয় (বিএসএমআরএইউ)",
+    "title": "ভর্তি পরীক্ষা সংক্রান্ত কার্যক্রম সুষ্ঠু ও সফলভাবে সম্পন্ন হওয়ায় সংশ্লিষ্ট সকলকে ধন্যবাদ ও অভিনন্দন জ্ঞাপন",
+    "url": "https://drive.google.com/file/d/17Dmomi4zqtydLOfB1IJIZ_s4xXpIj-c8/view?usp=sharing",
+    "pdf": false,
+    "detectedAt": "2027-01-02T18:18:54.429Z"
+  },
+  {
+    "id": "058c06532ffa2630",
+    "source": "cstu",
+    "code": "CSTU",
+    "name": "চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "Admission",
+    "url": "https://admission.cstu.ac.bd/",
+    "pdf": false,
+    "detectedAt": "2027-01-02T18:18:54.429Z"
+  },
+  {
     "id": "aacd0b182fbc9741",
     "source": "sust",
     "code": "SUST",
@@ -2958,45 +2998,5 @@
     "url": "https://www.nu.ac.bd/uploads/notices/notice_3772_pub_date_26112026.pdf",
     "pdf": true,
     "detectedAt": "2026-11-26T12:24:47.096Z"
-  },
-  {
-    "id": "7e74db276a3dacff",
-    "source": "butex",
-    "code": "BUTEX",
-    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
-    "title": "Admission Cancellation Notice: BSc in Textile Engineering",
-    "url": "https://www.butex.edu.bd/admission-cancellation-notice-bsc-in-textile-engineering-7/",
-    "pdf": false,
-    "detectedAt": "2026-11-26T12:24:47.096Z"
-  },
-  {
-    "id": "ddb747c33e15d983",
-    "source": "du",
-    "code": "DU",
-    "name": "ঢাকা বিশ্ববিদ্যালয়",
-    "title": "24 Nov Professional Masters in Information and Cyber Security (PMICS) প্রোগ্রামর জানুয়ারী-২০২৭ সেমিস্টারে (৮ম ব্যাচ) ভর্তি বিজ্ঞপ্তি 24 Nov, 2026",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29288",
-    "pdf": false,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "f29ab20111d4919e",
-    "source": "dgme-admission",
-    "code": "DGME",
-    "name": "সরকারি ও বেসরকারি মেডিকেল কলেজ (DGME)",
-    "title": "MBBS & BDS Admission",
-    "url": "https://dgme.teletalk.com.bd/mbbs/",
-    "pdf": false,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "cb6e8d88a908173d",
-    "source": "dgme-admission",
-    "code": "DGME",
-    "name": "সরকারি ও বেসরকারি মেডিকেল কলেজ (DGME)",
-    "title": "BUMS/BAMS/BHMS Admission",
-    "url": "https://dgme.teletalk.com.bd/bums/",
-    "pdf": false,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
   }
 ]
