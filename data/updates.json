@@ -1,5 +1,25 @@
 [
   {
+    "id": "a31850ea24a28e68",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#f796939a9e84849e9899b784828483d9929382",
+    "pdf": false,
+    "detectedAt": "2027-01-02T03:26:29.736Z"
+  },
+  {
+    "id": "0d63b004bd56cbfc",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#3352575e5a40405a5c5d73404640471d565746",
+    "pdf": false,
+    "detectedAt": "2027-01-02T03:26:29.736Z"
+  },
+  {
     "id": "bfab9271d97f8afb",
     "source": "sust",
     "code": "SUST",
@@ -2976,26 +2996,6 @@
     "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
     "title": "Admission Circular and Application Form for the Master of Pharmacy (Professional) Program, Spring 2027",
     "url": "https://jnu.ac.bd/assets/notice/ce093b46b5d7cc6abf47b653313ce01d.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "f7e9780c7822e498",
-    "source": "butex",
-    "code": "BUTEX",
-    "name": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বুটেক্স)",
-    "title": "Re-Admission Notice of MBA in Textiles Program 10th Batch 2nd Semester",
-    "url": "https://www.butex.edu.bd/re-admission-notice-of-mba-in-textiles-program-10th-batch-2nd-semester/",
-    "pdf": false,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "13820c7e646caf52",
-    "source": "bdu",
-    "code": "BDU",
-    "name": "গাজীপুর ডিজিটাল ইউনিভার্সিটি (বিডিইউ)",
-    "title": "স্নাতকোত্তর প্রোগ্রামের ২০২৫-২৬ সেশনে ভর্তি বিজ্ঞপ্তি",
-    "url": "https://uftb.ac.bd/uploads/topics/17955791289748.pdf",
     "pdf": true,
     "detectedAt": "2026-11-25T09:50:15.945Z"
   }
