@@ -1,5 +1,35 @@
 [
   {
+    "id": "aacd0b182fbc9741",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#81e0e5ece8f2f2e8eeefc1f2f4f2f5afe4e5f4",
+    "pdf": false,
+    "detectedAt": "2027-01-02T11:25:16.897Z"
+  },
+  {
+    "id": "52044081dc629868",
+    "source": "sust",
+    "code": "SUST",
+    "name": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "title": "[email protected]",
+    "url": "https://admission.sust.edu.bd/cdn-cgi/l/email-protection#fb9a9f96928888929495bb888e888fd59e9f8e",
+    "pdf": false,
+    "detectedAt": "2027-01-02T11:25:16.897Z"
+  },
+  {
+    "id": "4dada545221ee38b",
+    "source": "cvasu",
+    "code": "CVASU",
+    "name": "চট্টগ্রাম ভেটেরিনারি ও এনিম্যাল সাইন্সেস বিশ্ববিদ্যালয়",
+    "title": "চট্টগ্রামে সুষ্ঠু ও শান্তিপূর্ণভাবে কৃষিগুচ্ছ ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "url": "https://www.cvasu.ac.bd/news-with-image/441",
+    "pdf": false,
+    "detectedAt": "2027-01-02T11:25:16.897Z"
+  },
+  {
     "id": "a31850ea24a28e68",
     "source": "sust",
     "code": "SUST",
@@ -2967,36 +2997,6 @@
     "title": "BUMS/BAMS/BHMS Admission",
     "url": "https://dgme.teletalk.com.bd/bums/",
     "pdf": false,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "bcee9cbc82143a46",
-    "source": "dgme-admission",
-    "code": "DGME",
-    "name": "সরকারি ও বেসরকারি মেডিকেল কলেজ (DGME)",
-    "title": "IHT/MATS Admission",
-    "url": "https://dgme.teletalk.com.bd/iht_mats",
-    "pdf": false,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "f8f8f5b2308ce571",
-    "source": "bou",
-    "code": "BOU",
-    "name": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
-    "title": "Finally Selected Applicant List for Admission of BFSN Program (Session: 2025 - 2026), 7th Batch 2026-11-23",
-    "url": "https://www.bou.ac.bd/upload/notice/admission/1882821690440425.pdf",
-    "pdf": true,
-    "detectedAt": "2026-11-25T09:50:15.945Z"
-  },
-  {
-    "id": "1095ed3e3feb59f8",
-    "source": "jnu",
-    "code": "JnU",
-    "name": "জগন্নাথ বিশ্ববিদ্যালয় (জবি)",
-    "title": "Admission Circular and Application Form for the Master of Pharmacy (Professional) Program, Spring 2027",
-    "url": "https://jnu.ac.bd/assets/notice/ce093b46b5d7cc6abf47b653313ce01d.pdf",
-    "pdf": true,
     "detectedAt": "2026-11-25T09:50:15.945Z"
   }
 ]
